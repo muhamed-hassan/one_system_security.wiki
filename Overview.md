@@ -23,7 +23,7 @@
 
 * authentication flow: username/password using login form [Frontend (WEB | MOBILE)] to get the jwt token
 
-* decoding 'roles' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
+* decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
 
 * exchanging jwt token with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints 
 
