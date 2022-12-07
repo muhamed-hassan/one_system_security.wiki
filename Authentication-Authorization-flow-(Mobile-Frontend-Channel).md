@@ -9,7 +9,8 @@
 
 */
 
-// Request-URL => http[s]://<DNS-HOST-SERVER>/authenticate
+// Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
+
 // Check this file: sample-app => com.poc.infrastructure.configs.JwtAuthenticationFilter
 
 var jwtToken = // extract response-header "Authorization" and trim "Bearer " which prefixes the JWT token value [the final value shall be like the above]
