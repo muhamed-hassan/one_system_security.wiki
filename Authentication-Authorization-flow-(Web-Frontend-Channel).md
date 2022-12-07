@@ -22,7 +22,7 @@ var jwtTokenExpirationTime = decodedJwtToken.exp; //Expiration-Time in milli-sec
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-// Hint: JWT-Token is stored in local-storage [https://www.w3schools.com/jsref/prop_win_localstorage.asp]
+// Hint: JWT-Token is stored in [local-storage](https://www.w3schools.com/jsref/prop_win_localstorage.asp)
 
 // Hint: Upon logout you can remove the JWT-Token from local-storage or keep it for future usage based on UI/UX Designer analysis
 
