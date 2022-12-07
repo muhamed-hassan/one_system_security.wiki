@@ -12,4 +12,4 @@
 
 ***
 
-This [tool](https://www.postman.com/downloads/) is recommended to interact with those REST-API-SERIVCEs.
+This [tool](https://www.postman.com/downloads/) is recommended to interact with those REST-API-SERVICEs.
