@@ -16,7 +16,6 @@
 * sample-app (mimics a business logic)
    - login endpoint (username/password) => /authenticate
    - add some security configs over the existing endpoints to differentiate between user_a and user_b types in the example
-   - add CURL example for full visibility over the sent request
 
 ***
 
