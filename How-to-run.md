@@ -1,0 +1,11 @@
+### DB shall be up and running
+
+***
+
+### Run [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api) for user's administration stuff like registration ... etc => [part of the internal system - for demo purposes it's made in Java]:
+`./mvnw clean package spring-boot:run`
+
+***
+
+### Run [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/sample-app) => This one shall simulate a REST-API-SERVICE [part of the externalized services] which interacts with the frontend channels:
+`./mvnw clean package spring-boot:run`
