@@ -1,1 +1,5 @@
 ![ERD](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/ERD%20-%201%20System%20Boundary%20(Authentication%20-%20Authorization).png)
+
+### Implementation Details can be found [here](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db)
+* Create Schema [DB Skeleton] 
+* Initialize the Schema [Fill the Skeleton with DDLs and some DMLs if any]
