@@ -13,7 +13,7 @@
 * [registration app](https://github.com/muhamed-hassan/one_system_security_poc/wiki/registration-app-details) (doesn't reflect the real world need [just check the above points to know the proper technology for that purpose in real life not in a POC], however it's used here to write properly over this DB instance)
    - unsecured [out of scope]
    - accepts a json payload of `user` who is a system-actor from a certain type, so he/she can access the externalized service from outside properly
-* sample-app (mimics a business logic)
+* [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/wiki/sample-app-details) (mimics a business logic)
    - login endpoint (username/password) => /authenticate
    - security configs added over the existing endpoints to differentiate between user_a and user_b types in the example
 
