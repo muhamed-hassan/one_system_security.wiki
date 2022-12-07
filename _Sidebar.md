@@ -2,3 +2,5 @@
 2. [ERD](https://github.com/muhamed-hassan/one_system_security_poc/wiki/ERD)
 3. [Authentication/Authorization flow (Web Frontend Channel)](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Authentication-Authorization-flow-(Web-Frontend-Channel))
 4. [Authentication/Authorization flow (Mobile Frontend Channel)](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Authentication-Authorization-flow-(Mobile-Frontend-Channel))
+5. [registration-app details](https://github.com/muhamed-hassan/one_system_security_poc/wiki/registration-app-details)
+6. [sample-app details](https://github.com/muhamed-hassan/one_system_security_poc/wiki/sample-app-details)
