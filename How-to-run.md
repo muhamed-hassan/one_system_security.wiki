@@ -9,3 +9,7 @@
 
 ### Run [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/sample-app) => This one shall simulate a REST-API-SERVICE [part of the externalized services] which interacts with the frontend channels:
 `./mvnw clean package spring-boot:run`
+
+***
+
+This [tool](https://www.postman.com/downloads/) is recommended to interact with those REST-API-SERIVCEs.
