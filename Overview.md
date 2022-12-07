@@ -26,6 +26,7 @@
 * decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
 
 * exchanging jwt token with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints 
+   - Used form in action: `Authorization: Bearer <JWT-TOKEN>`
 
 * for moderate user experience, jwt token expiration is set to 1 day (86400000 ms), after that the user has to do a login again (redirect to login ui-screen if the user tried to access a ui-screen or backend-rest-endpoint) to get a new jwt token
    - ms refers to milli-seconds
