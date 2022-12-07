@@ -15,7 +15,7 @@
    - accepts a json payload of `user` who is a system-actor from a certain type, so he/she can access the externalized service from outside properly
 * sample-app (mimics a business logic)
    - login endpoint (username/password) => /authenticate
-   - add some security configs over the existing endpoints to differentiate between user_a and user_b types in the example
+   - security configs added over the existing endpoints to differentiate between user_a and user_b types in the example
 
 ***
 
