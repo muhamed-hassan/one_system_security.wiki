@@ -2,7 +2,7 @@
 
 /*
 // Example of JWT Token:
-//**********************
+//
 
 "eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyX2EiLCJleHAiOjE2NzA0MzA5MTIsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.z_ZTYKPcLVtgB6bn5iQ6SvANCK8VOcSiuG_THIdCB4w-gMn1tYlMnbBTFcmCnH_U9J2QEstb2V9VuDzDzP3MWQ"
 
@@ -22,6 +22,7 @@ var jwtTokenExpirationTime = decodedJwtToken.exp; //Expiration-Time in milli-sec
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 // Hint: JWT-Token is stored in local-storage [https://www.w3schools.com/jsref/prop_win_localstorage.asp]
+
 // Hint: Upon logout you can remove the JWT-Token from local-storage or keep it for future usage based on UI/UX Designer analysis
 
 // Hint: exchanging JWT-Token later along with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints
