@@ -24,10 +24,10 @@ var jwtTokenExpirationTime = decodedJwtToken.exp; //Expiration-Time in milli-sec
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-// Hint: JWT-Token is stored in file-system 
+**`Hint:`** JWT-Token is stored in file-system 
 
-// Hint: Upon logout you can remove the JWT-Token from file-system or keep it for future usage based on UI/UX Designer analysis
+**`Hint:`** Upon logout you can remove the JWT-Token from file-system or keep it for future usage based on UI/UX Designer analysis
 
-// Hint: exchanging JWT-Token later along with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints
+**`Hint:`** exchanging JWT-Token later along with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints
 
-// Hint: jwtTokenExpirationTime is useful to renew the JWT-Token after expiration using the authentication flow which is followed during login 
+**`Hint:`** jwtTokenExpirationTime is useful to renew the JWT-Token after expiration using the authentication flow which is followed during login 
