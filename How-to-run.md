@@ -1,4 +1,4 @@
-### DB shall be up and running
+### DB shall be up and running (This POC used MySQL Server Community Edition with MySQL Workbench)
 
 ***
 
