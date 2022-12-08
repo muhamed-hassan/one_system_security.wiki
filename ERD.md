@@ -2,4 +2,4 @@
 
 ### Implementation Details can be found [here](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db)
 * Create Schema [DB Skeleton] 
-* Initialize the Schema [Fill the Skeleton with [`DDLs`](https://en.wikipedia.org/wiki/Data_definition_language) and some DMLs if any]
+* Initialize the Schema [Fill the Skeleton with [`DDLs`](https://en.wikipedia.org/wiki/Data_definition_language) and some [`DMLs`](https://en.wikipedia.org/wiki/Data_manipulation_language) if any]
