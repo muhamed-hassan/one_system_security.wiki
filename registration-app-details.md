@@ -12,3 +12,9 @@
         - Creates a user entity with proper active flags
         - Encrypt password field
     - Controller: `UserController`
+
+***
+
+### Test the endpoint using CURL example:
+
+`curl --data '{"systemActorId": "1", "username": "user_yyy", "password": "1234ZZqw", "name": "user yyy", "mobile": "01123455611", "email": "user_yyy@university.com"}' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/users`
