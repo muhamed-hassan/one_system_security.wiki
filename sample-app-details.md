@@ -18,4 +18,9 @@ user_b/1234AAaa => Type 2
 
 **`Hint:`** This custom request-header `Device-Type: WEB` is used to differentiate the source-device-type like a browser opened from a computer or a mobile app (*.apk) installed over android-based-device, so later the frontend channel will have the accessible UI-screens based on the source-device-type per system-actor (user-type). For more details check this [file](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java).
 
+***
+
+### 2. Test a secured endpoint after viewing it's frontend channel whether it's UI (WEB or MOBILE) using CURL:
+
+`curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyX2EiLCJleHAiOjE2NzA2NTU5NzYsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.KQnFj_VzooqTBa9dGRnl-hxnzn7f9-7HzaHFpb_PVCTLcFrcEyxE1HxzyR5TncoMooF7HwjxdYCp3KwnMeiItg" --header "Accept: application/json" --request GET http://localhost:8080/v1/resources`
 
