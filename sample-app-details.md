@@ -8,3 +8,9 @@ user_a/1234AAaa => Type 1
 
 user_b/1234AAaa => Type 2
 
+***
+
+### Test login endpoint
+
+`curl --verbose --data "username=user_a" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: WEB" --request POST http://localhost:8080/authenticate`
+
