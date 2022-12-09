@@ -10,7 +10,7 @@ user_b/1234AAaa => Type 2
 
 ***
 
-### Test login endpoint
+### Test login endpoint using [CURL](https://curl.se/docs/manpage.html) example which is considered a form-submission via the frontend channels UI (WEB | MOBILE):
 
 `curl --verbose --data "username=user_a" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: WEB" --request POST http://localhost:8080/authenticate`
 
