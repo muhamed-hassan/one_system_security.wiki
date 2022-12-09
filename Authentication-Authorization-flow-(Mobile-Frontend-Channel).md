@@ -11,7 +11,7 @@
 
 // Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
-// Check this file: [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/sample-app) => [com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
+// [sample-app::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 
 var jwtToken = // extract response-header "Authorization" and trim "Bearer " which prefixes the JWT token value [the final value shall be like the above]
 
