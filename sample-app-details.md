@@ -24,3 +24,6 @@ user_b/1234AAaa => Type 2
 
 `curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyX2EiLCJleHAiOjE2NzA2NTU5NzYsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.KQnFj_VzooqTBa9dGRnl-hxnzn7f9-7HzaHFpb_PVCTLcFrcEyxE1HxzyR5TncoMooF7HwjxdYCp3KwnMeiItg" --header "Accept: application/json" --request GET http://localhost:8080/v1/resources`
 
+![image](https://user-images.githubusercontent.com/17825804/206671295-f4a088c1-b98f-4bde-8d4e-a4dd0ddd0c3b.png)
+
+
