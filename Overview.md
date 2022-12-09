@@ -16,7 +16,7 @@
    - accepts a json payload of `user` who is a system-actor from a certain type, so he/she can access the externalized service from outside properly
 * [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/wiki/sample-app-details) (mimics a business logic)
    - login endpoint (username/password) => /authenticate
-   - security configs added over the existing endpoints to differentiate between user_a and user_b types in the example
+   - security configs added over the existing endpoints to differentiate between `user_a` and `user_b` types in the example
 
 ***
 
