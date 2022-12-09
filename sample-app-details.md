@@ -14,3 +14,6 @@ user_b/1234AAaa => Type 2
 
 `curl --verbose --data "username=user_a" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: WEB" --request POST http://localhost:8080/authenticate`
 
+![image](https://user-images.githubusercontent.com/17825804/206645867-82617b27-54fe-4b80-b383-fee3c194b2e2.png)
+
+
