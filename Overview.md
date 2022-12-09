@@ -22,7 +22,7 @@
 
 ### Planned Logic:
 
-* authentication flow: username/password using login form [Frontend (WEB | MOBILE)] to get the jwt token
+* authentication flow: username/password using login-form [Frontend (WEB | MOBILE)] to get the jwt token
 
 * decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
 
