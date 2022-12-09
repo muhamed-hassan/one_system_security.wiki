@@ -16,4 +16,8 @@ user_b/1234AAaa => Type 2
 
 ![image](https://user-images.githubusercontent.com/17825804/206645867-82617b27-54fe-4b80-b383-fee3c194b2e2.png)
 
+***
+
+**`Hint:`** This custom request-header `Device-Type: WEB` is used to differentiate the source-device-type like a browser opened from a computer or a mobile app (*.apk) installed over android-based-device, so later the frontend channel will have the accessible UI-screens based on the source-device-type per system-actor (user-type)
+
 
