@@ -2,7 +2,7 @@
 
 ***
 
-- User registration endpoint design:
+### User registration endpoint design:
     - POST /v1/users
     - Request: 
         - Body: NewUser `{systemActorId: int32, username: text, password: text, name: text, mobile: text, email: text}`
