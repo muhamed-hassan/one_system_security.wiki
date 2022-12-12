@@ -3,6 +3,7 @@
 ***
 
 ### User registration endpoint design:
+    - Controller: `UserController`
     - POST /v1/users
     - Request: 
         - Body: NewUser `{systemActorId: int32, username: text, password: text, name: text, mobile: text, email: text}`
@@ -11,8 +12,7 @@
     - Data Storage Write [TX]:
         - Creates a user entity with proper active flags
         - Encrypt password field
-    - Controller: `UserController`
-
+    
 ***
 
 ### Test the endpoint using [`CURL`](https://curl.se/docs/manpage.html) example:
