@@ -13,7 +13,12 @@
 ***
 
 ### Run [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/sample-app) => This one shall simulate a REST-API-SERVICE [represents a business activity upon applying automation from manual-system] which interacts with the frontend channels:
-`./mvnw clean package spring-boot:run`
+
+* Using Terminal: `./mvnw clean package spring-boot:run`
+
+**OR**
+
+* Using IDE: Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/Launcher.java#L9)
 
 ***
 
