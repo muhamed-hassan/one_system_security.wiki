@@ -3,7 +3,12 @@
 ***
 
 ### Run [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api) for user's administration stuff like registration ... etc => [part of the internal system - for demo purposes it's made in Java]:
-`./mvnw clean package spring-boot:run`
+
+* Using Terminal: `./mvnw clean package spring-boot:run`
+
+**OR**
+
+* Using IDE: Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/Launcher.java#L9)
 
 ***
 
