@@ -22,6 +22,4 @@
 
 ***
 
-This [tool](https://www.postman.com/downloads/) is recommended to interact with those REST-API-SERVICEs.
-
-To get more visibility, you can use this awesome 😍 command_line-utility [`CURL`](https://curl.se/docs/manpage.html)
+To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
