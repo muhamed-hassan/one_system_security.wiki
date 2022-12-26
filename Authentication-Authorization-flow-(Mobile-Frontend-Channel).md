@@ -24,7 +24,7 @@ var jwtTokenExpirationTime = decodedJwtToken.exp; //Expiration-Time in milli-sec
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-**`Hint:`** JWT-Token is stored in file-system 
+**`Hint:`** JWT-Token is stored in [file-system](https://en.wikipedia.org/wiki/File_system) 
 
 **`Hint:`** Upon logout you can remove the JWT-Token from file-system or keep it for future usage based on UI/UX Designer analysis
 
