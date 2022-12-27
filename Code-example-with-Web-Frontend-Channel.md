@@ -24,3 +24,10 @@ console.log('> jwtTokenExpirationTime => ' + jwtTokenExpirationTime);
  * long sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
  */
 
+***
+
+**Output:**
+
+![image](https://user-images.githubusercontent.com/17825804/209646941-185a46bc-bf0f-4a88-b0d8-7698b3f48790.png)
+
+
