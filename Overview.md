@@ -1,6 +1,6 @@
 ### Design Notes for real world need:
 
-* Choose a [relational-db](https://en.wikipedia.org/wiki/Relational_database) for that purpose like [`MySQL Server Community Edition`](https://dev.mysql.com/downloads/mysql/)
+* Choose a [relational-db](https://en.wikipedia.org/wiki/Relational_database) for that purpose like [`MySQL Server Community Edition`](https://en.wikipedia.org/wiki/MySQL)
 * MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server 64 bits LTS distro`](https://ubuntu.com/download/server)
 * 2 sub-networks contains 2 systems per each as below:
   - An internal system (like users registration system inside a university) using other technologies to fit that purpose [pick that stuff from the technologies taught inside the universities for handling **`estimated stable load`**. [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) over [.Net](https://en.wikipedia.org/wiki/.NET) from [Microsoft](https://en.wikipedia.org/wiki/Microsoft) (Lovely [`Windows Server`](https://en.wikipedia.org/wiki/Windows_Server) using [virtualization](https://en.wikipedia.org/wiki/Virtualization) model ONLY with [VMs](https://en.wikipedia.org/wiki/Virtual_machine)), so it is good for internal systems. Same logic which turns manual-information-systems into automated-information-systems.] Then there is an integration between them and the other system which externalize the internal services to the final end users. Just think about multiple cooperated networks for a sec
