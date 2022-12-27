@@ -39,3 +39,16 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 > accessibleUiScreens => [screen_name_x1, screen_name_x2, screen_name_x3]
 
 > jwtTokenExpirationTime => 1672132085
+
+***
+***
+
+**Used library as a maven dependency:**
+
+![image](https://user-images.githubusercontent.com/17825804/209640599-911f28ec-e994-4ab5-a3d6-d4f944afb0ac.png)
+
+***
+***
+
+**Used Java version is 11**
+
