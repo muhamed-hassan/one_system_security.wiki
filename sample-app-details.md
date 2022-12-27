@@ -2,7 +2,7 @@
 
 ***
 
-### users in action to access the endpoints
+### Users in action to access the endpoints
 
 username_x/1234AAaa => Type 1
 
