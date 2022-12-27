@@ -2,3 +2,30 @@ Original form from the HTTP-Response is `Authorization: Bearer eyJ0eXAiOiJqd3QiL
 
 The used form shall remove this segment `Authorization: Bearer ` before usage like below code example:
 
+            String jwtToken = "eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjcyMTMyMDg1LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.QXZULySeU0P449dZj-NuyoJoTnvsA1M7240CQOEYpXuSwO9uu9Cj0W4JCIRa_rwfvszEKIdqYigjk-gbgAacOQ";
+		
+		String payload = jwtToken.split("\\.")[1];
+		
+		Base64.Decoder decoder = Base64.getUrlDecoder();
+		String decodedPayload = new String(decoder.decode(payload));
+		System.out.println("> decodedPayload => " + decodedPayload);
+		
+		ObjectMapper mapper = new ObjectMapper();
+		ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, ObjectNode.class);
+		
+		JsonNode decodedRolNode = decodedPayloadNode.get("rol");
+		Iterator<JsonNode> iterator = decodedRolNode.elements();
+		List<String> accessibleUiScreens = new ArrayList<String>();
+		while (iterator.hasNext()) {
+			JsonNode currentElement = iterator.next();
+			accessibleUiScreens.add(currentElement.asText());
+		}
+		System.out.println("> accessibleUiScreens => " + accessibleUiScreens);
+		
+		JsonNode decodedExpNode = decodedPayloadNode.get("exp");
+		long jwtTokenExpirationTime = decodedExpNode.asInt(); // time in milliseconds (ms)
+		System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
+		/* Session period formula:
+		 * =======================
+		 * long sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
+		*/
