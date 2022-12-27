@@ -15,5 +15,6 @@
 * Upon logout you can remove the JWT-Token from file-system or keep it for future usage based on UI/UX Designer analysis
 
 * Exchanging JWT-Token later along with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints
+  - Used form in action: `Authorization: Bearer <JWT-TOKEN>`
 
 * `jwtTokenExpirationTime` is useful to renew the JWT-Token after expiration using the authentication flow which is followed during login 
