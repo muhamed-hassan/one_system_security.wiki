@@ -4,7 +4,7 @@
 
 // [sample-app::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 
-[Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example---Mobile-Frontend-Channel)
+[Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example-with-Mobile-Frontend-Channel)
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
