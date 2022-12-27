@@ -13,14 +13,7 @@
 
 // [sample-app::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 
-var jwtToken = // extract response-header "Authorization" and trim "Bearer " which prefixes the JWT token value [the final value shall be like the above]
-
-var decodedJwtToken = // split jwtToken based on `.` then parse it via a jsonLib to get a json object
-
-var accessibleUiScreens = decodedJwtToken.rol;
-
-var jwtTokenExpirationTime = decodedJwtToken.exp; //Expiration-Time in milli-seconds
-
+[Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example---Mobile-Frontend-Channel)
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
