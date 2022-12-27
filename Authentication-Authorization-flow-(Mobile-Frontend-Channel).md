@@ -1,14 +1,5 @@
 ![https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/Authentication-Authorization%20flow%20(Mobile%20Frontend%20Channel).png](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/Authentication-Authorization%20flow%20(Mobile%20Frontend%20Channel).png)
 
-
-/*
-// Example of JWT Token:
-//
-
-"eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VyX2EiLCJleHAiOjE2NzA0MzA5MTIsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.z_ZTYKPcLVtgB6bn5iQ6SvANCK8VOcSiuG_THIdCB4w-gMn1tYlMnbBTFcmCnH_U9J2QEstb2V9VuDzDzP3MWQ"
-
-*/
-
 // Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 // [sample-app::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
