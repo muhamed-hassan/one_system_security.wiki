@@ -4,15 +4,15 @@
 
 ### users in action to access the endpoints
 
-user_a/1234AAaa => Type 1
+username_x/1234AAaa => Type 1
 
-user_b/1234AAaa => Type 2
+username_y/1234AAaa => Type 2
 
 ***
 
 ### 1. Test login endpoint using [`CURL`](https://curl.se/docs/manpage.html) example which is considered a form-submission via the frontend channels UI (WEB | MOBILE):
 
-`curl --verbose --data "username=user_a" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: WEB" --request POST http://localhost:8080/authenticate`
+`curl --verbose --data "username=username_x" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: WEB" --request POST http://localhost:8080/authenticate`
 
 ![image](https://user-images.githubusercontent.com/17825804/206645867-82617b27-54fe-4b80-b383-fee3c194b2e2.png)
 
