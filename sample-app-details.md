@@ -1,4 +1,4 @@
-### [`Used DB Instance Configs`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/resources/application.yaml#L4-L7)
+### [`Used DB Instance Configs`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/resources/application.properties)
 
 ***
 
