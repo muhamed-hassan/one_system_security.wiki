@@ -1,8 +1,8 @@
 ![Authentication-Authorization flow (Web Frontend Channel)](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/Authentication-Authorization%20flow%20(Web%20Frontend%20Channel).png)
 
-// Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
+Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
-// [sample-app::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
+[sample-app::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 
 [Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example-with-Web-Frontend-Channel)
 
