@@ -6,7 +6,7 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 		
 		String payload = jwtToken.split("\\.")[1];
 		
-		Base64.Decoder decoder = Base64.getUrlDecoder();
+		java.util.Base64.Decoder decoder = java.util.Base64.getUrlDecoder();
 		String decodedPayload = new String(decoder.decode(payload));
 		System.out.println("> decodedPayload => " + decodedPayload);
 		
