@@ -40,4 +40,7 @@
 
 1 network (Example: University system) with n sub-networks planned via network engineers during the design phase.
 
-Users-db should be planned within the network of the internal system (Example: users registration via administration of the university), then it shall be reused via another network of the other system [example of a university system: getting grades, asking for papers (governmental certificates that is connected to a citizen) via postal services, ...] which externalize the services of an organization
+Users-db should be planned within the network of the internal system: 
+* Example: users registration via administration of the university, 
+* then it shall be reused via another network of the other system 
+  - Example of a university system: getting grades, asking for official papers (governmental certificates that is connected to a citizen) via postal services which externalize the services of an organization
