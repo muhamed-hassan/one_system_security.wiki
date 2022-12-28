@@ -10,10 +10,10 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 		String decodedPayload = new String(decoder.decode(payload));
 		System.out.println("> decodedPayload => " + decodedPayload);
 		
-		ObjectMapper mapper = new ObjectMapper();
+		com.fasterxml.jackson.databind.ObjectMapper mapper = new com.fasterxml.jackson.databind.ObjectMapper();
 		ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, ObjectNode.class);
 		
-		JsonNode decodedRolNode = decodedPayloadNode.get("rol");
+		com.fasterxml.jackson.databind.JsonNode decodedRolNode = decodedPayloadNode.get("rol");
 		Iterator<JsonNode> iterator = decodedRolNode.elements();
 		List<String> accessibleUiScreens = new ArrayList<String>();
 		while (iterator.hasNext()) {
@@ -22,7 +22,7 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 		}
 		System.out.println("> accessibleUiScreens => " + accessibleUiScreens);
 		
-		JsonNode decodedExpNode = decodedPayloadNode.get("exp");
+		com.fasterxml.jackson.databind.JsonNode decodedExpNode = decodedPayloadNode.get("exp");
 		long jwtTokenExpirationTime = decodedExpNode.asInt(); // time in milliseconds (ms)
 		System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
 		/* Session period formula:
