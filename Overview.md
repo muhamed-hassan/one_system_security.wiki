@@ -22,14 +22,15 @@
 
 ### Planned Logic:
 
-* authentication flow: username/password using login-form [Frontend (WEB | MOBILE)] to get the jwt token
+* authentication flow: 
+  - username/password using login-form [Frontend (WEB | MOBILE)] to get the [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 
-* decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
+* authorization flow: 
+  - decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
+  - exchanging [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token) with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints 
+    - Used form in action: `Authorization: Bearer <JWT-TOKEN>`
 
-* exchanging jwt token with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints 
-   - Used form in action: `Authorization: Bearer <JWT-TOKEN>`
-
-* for moderate user experience, jwt token expiration is set to 1 day (86,400,000 ms), after that the user has to do a login again (redirect to login ui-screen if the user tried to access a ui-screen or backend-rest-endpoint) to get a new jwt token
+* for moderate user experience, [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token) expiration is set to 1 day (86,400,000 ms), after that the user has to do a login again (redirect to login ui-screen if the user tried to access a ui-screen or backend-rest-endpoint) to get a new [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token)
    - ms refers to milli-seconds
 
 
