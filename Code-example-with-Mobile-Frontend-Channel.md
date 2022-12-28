@@ -11,13 +11,13 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 		System.out.println("> decodedPayload => " + decodedPayload);
 		
 		com.fasterxml.jackson.databind.ObjectMapper mapper = new com.fasterxml.jackson.databind.ObjectMapper();
-		ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, ObjectNode.class);
+		com.fasterxml.jackson.databind.node.ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, com.fasterxml.jackson.databind.node.ObjectNode.class);
 		
 		com.fasterxml.jackson.databind.JsonNode decodedRolNode = decodedPayloadNode.get("rol");
-		Iterator<JsonNode> iterator = decodedRolNode.elements();
+		Iterator<com.fasterxml.jackson.databind.JsonNode> iterator = decodedRolNode.elements();
 		List<String> accessibleUiScreens = new ArrayList<String>();
 		while (iterator.hasNext()) {
-			JsonNode currentElement = iterator.next();
+			com.fasterxml.jackson.databind.JsonNode currentElement = iterator.next();
 			accessibleUiScreens.add(currentElement.asText());
 		}
 		System.out.println("> accessibleUiScreens => " + accessibleUiScreens);
