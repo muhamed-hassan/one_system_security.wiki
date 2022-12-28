@@ -21,7 +21,7 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
                 console.log('> jwtTokenExpirationTime => ' + jwtTokenExpirationTime);
                 /* Session period formula:
                  * =======================
-                 * long sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
+                 * var sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
                  */
 
 ***
