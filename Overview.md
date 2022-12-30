@@ -4,7 +4,10 @@
 * MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server 64 bits LTS distro`](https://ubuntu.com/download/server)
 * 2 sub-networks contains 2 systems per each as below:
   - An internal system (like users registration system inside a university) using other technologies to fit that purpose [pick that stuff from the technologies taught inside the universities for handling **`estimated stable load`**. [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) over [.Net](https://en.wikipedia.org/wiki/.NET) from [Microsoft](https://en.wikipedia.org/wiki/Microsoft) (Lovely [`Windows Server`](https://en.wikipedia.org/wiki/Windows_Server) using [virtualization](https://en.wikipedia.org/wiki/Virtualization) model ONLY with [VMs](https://en.wikipedia.org/wiki/Virtual_machine)), so it is good for internal systems. Same logic which turns manual-information-systems into automated-information-systems.] Then there is an integration between them and the other system which externalize the internal services to the final end users. Just think about multiple cooperated networks for a sec
-  - Another system (using [sun](https://en.wikipedia.org/wiki/Sun_Microsystems) technologies which are designed for high fluctuated loads over the time) which is responsible of externalizing the services to the end users (like checking the results of exams, enrolling in certain subjects during a certain semester, ... etc) and responsible of the authentication/authorization flow on the same DB instance
+  - Another system using [sun](https://en.wikipedia.org/wiki/Sun_Microsystems) technologies which are designed for high fluctuated loads over the time which is responsible of the authentication/authorization flow on the same DB instance and externalizing the services to the end users like: 
+    - checking the results of exams, 
+    - enrolling in certain subjects during a certain semester, 
+    - ... etc
 * Business activities tables can be added to the current `mysql-schema` as well. Just rename the `schema-name` to simulate a business real world case
 
 ***
