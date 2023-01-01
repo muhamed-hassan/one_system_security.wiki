@@ -8,7 +8,7 @@
     - checking the results of exams, 
     - enrolling in certain subjects during a certain semester, 
     - ... etc
-* Business activities tables can be added to the current `mysql-schema` as well. Just rename the `schema-name` to simulate a business real world case
+* Business activities tables can be added to the current [`mysql-schema`](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db) as well. Just rename the `schema-name` to simulate a business real world case
 
 ***
 
