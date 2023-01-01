@@ -41,7 +41,7 @@
 ***
 ***
 
-1 network (Example: University system) with n sub-networks planned via network engineers during the design phase.
+1 network (Example: University system) with n sub-networks planned via [network engineers](https://jobdescriptionswiki.com/network-engineer-job-description/) during the design phase.
 
 Users-db should be planned within the network of the internal system: 
 * Example: users registration via administration of the university, 
