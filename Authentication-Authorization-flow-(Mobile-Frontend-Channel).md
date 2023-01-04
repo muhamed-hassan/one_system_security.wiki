@@ -1,3 +1,5 @@
+### **`Abstract Example:`**
+
 ![https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/Authentication-Authorization%20flow%20(Mobile%20Frontend%20Channel).png](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/Authentication-Authorization%20flow%20(Mobile%20Frontend%20Channel).png)
 
 Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
