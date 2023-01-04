@@ -48,3 +48,7 @@ Users-db should be planned within the network of the internal system:
 * Example: users registration via administration of the university, 
 * then it shall be reused via another network of the other system 
   - Example of a university system: getting grades, asking for official papers (governmental certificates that is connected to a citizen) via postal services which externalize the services of an organization
+
+***
+
+To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
