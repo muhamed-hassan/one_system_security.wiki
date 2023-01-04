@@ -1,34 +1,35 @@
 Original form from the HTTP-Response is `Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjcyMTMyMDg1LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.QXZULySeU0P449dZj-NuyoJoTnvsA1M7240CQOEYpXuSwO9uu9Cj0W4JCIRa_rwfvszEKIdqYigjk-gbgAacOQ`
 
 The used form shall remove this segment `Authorization: Bearer ` before usage like below code example:
+
 ```
-            String jwtToken = "eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjcyMTMyMDg1LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.QXZULySeU0P449dZj-NuyoJoTnvsA1M7240CQOEYpXuSwO9uu9Cj0W4JCIRa_rwfvszEKIdqYigjk-gbgAacOQ";
+String jwtToken = "eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjcyMTMyMDg1LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.QXZULySeU0P449dZj-NuyoJoTnvsA1M7240CQOEYpXuSwO9uu9Cj0W4JCIRa_rwfvszEKIdqYigjk-gbgAacOQ";
 		
-		String payload = jwtToken.split("\\.")[1];
+String payload = jwtToken.split("\\.")[1];
 		
-		java.util.Base64.Decoder decoder = java.util.Base64.getUrlDecoder();
-		String decodedPayload = new String(decoder.decode(payload));
-		System.out.println("> decodedPayload => " + decodedPayload);
+java.util.Base64.Decoder decoder = java.util.Base64.getUrlDecoder();
+String decodedPayload = new String(decoder.decode(payload));
+System.out.println("> decodedPayload => " + decodedPayload);
 		
-		com.fasterxml.jackson.databind.ObjectMapper mapper = new com.fasterxml.jackson.databind.ObjectMapper();
-		com.fasterxml.jackson.databind.node.ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, com.fasterxml.jackson.databind.node.ObjectNode.class);
+com.fasterxml.jackson.databind.ObjectMapper mapper = new com.fasterxml.jackson.databind.ObjectMapper();
+com.fasterxml.jackson.databind.node.ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, com.fasterxml.jackson.databind.node.ObjectNode.class);
 		
-		com.fasterxml.jackson.databind.JsonNode decodedRolNode = decodedPayloadNode.get("rol");
-		Iterator<com.fasterxml.jackson.databind.JsonNode> iterator = decodedRolNode.elements();
-		List<String> accessibleUiScreens = new ArrayList<String>();
-		while (iterator.hasNext()) {
-			com.fasterxml.jackson.databind.JsonNode currentElement = iterator.next();
-			accessibleUiScreens.add(currentElement.asText());
-		}
-		System.out.println("> accessibleUiScreens => " + accessibleUiScreens);
+com.fasterxml.jackson.databind.JsonNode decodedRolNode = decodedPayloadNode.get("rol");
+Iterator<com.fasterxml.jackson.databind.JsonNode> iterator = decodedRolNode.elements();
+List<String> accessibleUiScreens = new ArrayList<String>();
+while (iterator.hasNext()) {
+     com.fasterxml.jackson.databind.JsonNode currentElement = iterator.next();
+     accessibleUiScreens.add(currentElement.asText());
+}
+System.out.println("> accessibleUiScreens => " + accessibleUiScreens);
 		
-		com.fasterxml.jackson.databind.JsonNode decodedExpNode = decodedPayloadNode.get("exp");
-		long jwtTokenExpirationTime = decodedExpNode.asInt(); // time in milliseconds (ms)
-		System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
-		/* Session period formula:
-		 * =======================
-		 * long sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
-		*/
+com.fasterxml.jackson.databind.JsonNode decodedExpNode = decodedPayloadNode.get("exp");
+long jwtTokenExpirationTime = decodedExpNode.asInt(); // time in milliseconds (ms)
+System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
+/* Session period formula:
+* =======================
+* long sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
+*/
 ```
 
 ***
