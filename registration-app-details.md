@@ -2,8 +2,8 @@
 
 ***
 
+### User registration endpoint design:
 ```
-# User registration endpoint design:
     - Controller: `UserController`
     - POST /v1/users
     - Request: 
