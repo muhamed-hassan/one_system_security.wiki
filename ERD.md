@@ -1,3 +1,5 @@
+### **`Entity Relational Model:`**
+
 ![ERD](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/ERD%20-%201%20System%20Boundary%20(Authentication%20-%20Authorization).png)
 
 ### Implementation details can be found [here](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db)
