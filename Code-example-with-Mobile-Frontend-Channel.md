@@ -34,11 +34,13 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 
 **Output:**
 
-> `> decodedPayload => {"sub":"username_x","exp":1672132085,"rol":["screen_name_x1","screen_name_x2","screen_name_x3"]}`
+```
+> decodedPayload => {"sub":"username_x","exp":1672132085,"rol":["screen_name_x1","screen_name_x2","screen_name_x3"]}
 
-> `> accessibleUiScreens => [screen_name_x1, screen_name_x2, screen_name_x3]`
+> accessibleUiScreens => [screen_name_x1, screen_name_x2, screen_name_x3]
 
-> `> jwtTokenExpirationTime => 1672132085`
+> jwtTokenExpirationTime => 1672132085
+```
 
 ***
 ***
