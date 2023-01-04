@@ -2,7 +2,8 @@
 
 ***
 
-### User registration endpoint design:
+```
+# User registration endpoint design:
     - Controller: `UserController`
     - POST /v1/users
     - Request: 
@@ -12,6 +13,7 @@
     - Data Storage Write [TX]:
         - Creates a user entity with proper active flags
         - Encrypt password field
+```
     
 ***
 
