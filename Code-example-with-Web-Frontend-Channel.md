@@ -22,7 +22,7 @@ var jwtTokenExpirationTime = decodedExpNode; // time in milliseconds (ms)
 console.log('> jwtTokenExpirationTime => ' + jwtTokenExpirationTime);
 /* Session period formula:
 * =======================
-* var sessionPeriod = jwtTokenExpirationTime - System.currentTimeMillis();
+* var sessionPeriod = jwtTokenExpirationTime - Date.now();
 */
 ```
 
