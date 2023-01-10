@@ -2,19 +2,28 @@
 
 ***
 
-### User registration endpoint design:
-```
-    - Controller: `UserController`
-    - POST /v1/users
-    - Request: 
-        - Body: NewUser `{systemActorId: int32, username: text, password: text, name: text, mobile: text, email: text}`
-    - Response: 
-        - Http Status: 201
-    - Data Storage Write [TX]:
-        - Creates a user entity with proper active flags
-        - Encrypt password field
-```
-    
+### [`UserController.register()`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/interfaces/rest/controllers/UserController.java)
+
+- **Controller:** `UserController`
+- **POST** `/v1/users`
+- **Request:**
+  - Body: `{systemActorId: unsigned int32, username: text, password: text, name: text, mobile: text, email: text}`
+    - `username` is required
+    - `password` is required 
+    - `password` should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
+    - `name` is required
+    - `mobile` is required
+    - `mobile` is invalid => Pattern `(01)[0-9]{9}`
+    - `email` is required
+    - `email` is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
+  - Headers:
+    - Content-Type: `application/json`
+- **Response:** 
+  - HttpStatus: 201
+- **Data Storage WRITE:**
+  - Creates a user entity with proper active flags
+    - Encrypt password field
+
 ***
 
 > **Endpoint request example:** 
