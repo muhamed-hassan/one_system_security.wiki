@@ -14,7 +14,7 @@
 
 ### Example:
 
-* [registration app](https://github.com/muhamed-hassan/one_system_security_poc/wiki/registration-app-details): it's used here to write properly over this DB instance for integration purposes as mentioned before
+* [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API): it's used here to write properly over this DB instance for integration purposes as mentioned before
    - in real world scenario, it should be written in [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) as a REST API made for that purpose. Just follow [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle) and [KISS](https://en.wikipedia.org/wiki/KISS_principle). Just check the above points
    - unsecured [out of scope]
    - accepts a json payload of `user` who is a system-actor from a certain type, so he/she can access the externalized service from outside properly
