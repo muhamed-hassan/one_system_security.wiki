@@ -2,7 +2,7 @@
 
 ***
 
-### Users in action to access the endpoints after register them using the [registration app](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
+### Users in action to access the endpoints after register them using the [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
 
 username_x/1234AAaa => Type 1
 
