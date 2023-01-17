@@ -1,4 +1,4 @@
-# Base theories from universities worldwide regardless of suggested references:
+# Used theories from universities worldwide regardless of suggested references:
 
 * [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
 
