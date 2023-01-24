@@ -35,3 +35,10 @@ curl --verbose --data '{"systemActorId": "1", "username": "user_yyy", "password"
 ```
 
 ```
+
+***
+
+# Imagined REGISTRATION-FORM in action:
+
+![image](https://user-images.githubusercontent.com/17825804/214245852-b513bf0c-ab52-4dc2-86ab-05b5907714c6.png)
+
