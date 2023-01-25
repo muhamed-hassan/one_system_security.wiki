@@ -36,7 +36,7 @@
 ### Planned Logic:
 
 * authentication flow: 
-  - username/password using login-form [Frontend (WEB | MOBILE)] to get the [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token)
+  - username/password using [login-form [Frontend (WEB | MOBILE)]](https://github.com/muhamed-hassan/one_system_security_poc/wiki#imagined-login-form-to-do-the-authentication) to get the [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 
 * authorization flow: 
   - decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
