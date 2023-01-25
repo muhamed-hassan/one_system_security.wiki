@@ -8,7 +8,7 @@
 
 ***
 
-# Proof:-
+# [Proof](https://en.wikipedia.org/wiki/Mathematical_proof):-
 
 ### Securing frontend channels ([Web](https://en.wikipedia.org/wiki/Front-end_web_development) | [Mobile](https://en.wikipedia.org/wiki/Mobile_app_development)) of the system using Authentication/Authorization mechanisms: [**`Hint`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#adopted-architecture-overview)
 
