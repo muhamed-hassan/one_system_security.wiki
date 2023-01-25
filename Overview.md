@@ -27,7 +27,9 @@
    - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
 * [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/wiki/sample-app-details): Mimics a **single business activity** which comes from an entity that is subject to a governing system AKA manual-information-system which is about to be automated NOT from DARK MAGIC [SAAS](https://en.wikipedia.org/wiki/Software_as_a_service) theory like cow milk bottles 🤣 who came to the light from barbarians magicians who watches a lot of their dirty business movies AKA GANGS MAFIA in the hell before their life time. Something real and bloody authentic 💪
    - login endpoint (username/password) => [/authenticate](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
-   - security configs added over the existing endpoints to differentiate between `user_a` and `user_b` types in the example
+   - security configs added over the [existing endpoints](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/interfaces/rest/controllers/SampleController.java) to differentiate between `user_a` and `user_b` types in the example: 
+![image](https://user-images.githubusercontent.com/17825804/214508573-4f1b0b2a-3051-47b5-b7b4-ac136e5ddc03.png)
+
 
 ***
 
