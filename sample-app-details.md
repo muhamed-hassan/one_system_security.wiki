@@ -10,7 +10,7 @@ username_y/1234AAaa => Type 2
 
 ***
 
-> **1. Test login endpoint example which is considered a form-submission via the frontend channels UI (WEB | MOBILE):** 
+> **1. Test login endpoint example which is considered a form-submission via the [frontend channels UI (WEB | MOBILE)](https://github.com/muhamed-hassan/one_system_security_poc/wiki#imagined-login-form-to-do-the-authentication):** 
 
 ```
 curl --verbose --data "username=username_x" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: WEB" --request POST http://localhost:8080/authenticate
