@@ -1,3 +1,7 @@
+![schtgJ](https://user-images.githubusercontent.com/17825804/219566126-fcf77be5-4dad-4038-bae4-a57814189994.jpg)
+
+***
+
 ### Design Notes for real world need:
 
 * Choose a [relational-db](https://en.wikipedia.org/wiki/Relational_database) for that purpose like [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
