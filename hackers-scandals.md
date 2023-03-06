@@ -21,4 +21,4 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ***
 
-**[Fear](https://en.wikipedia.org/wiki/Fear) is a result of [ignorance](https://en.wikipedia.org/wiki/Ignorance) which is demolished via [legal education and science](https://en.wikipedia.org/wiki/Education).**
+**[Fear 😣 😨 😰](https://en.wikipedia.org/wiki/Fear) is a result of [ignorance ☠](https://en.wikipedia.org/wiki/Ignorance) which is demolished 💣 💥 🤜 🕳 via [legal education and science 📚 📝](https://en.wikipedia.org/wiki/Education).**
