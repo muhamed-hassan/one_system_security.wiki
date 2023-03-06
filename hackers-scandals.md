@@ -25,6 +25,8 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ***
 
+![watch-dogs-2-successfully-ditches-ubisofts-towers-for-a-fresh-fun-open-world-147732483718](https://user-images.githubusercontent.com/17825804/223179766-e54fc276-07e8-4dda-a0ac-e65abc7fc0ae.jpg)
+
 ![17739b6a45ff4e9fa60536606596ba173fcb14058b126f46b628dc7_rw_1920](https://user-images.githubusercontent.com/17825804/223160843-50a4d1d3-9dad-496a-8c03-194a91bdd961.jpg)
 
 ![2541048](https://user-images.githubusercontent.com/17825804/223160920-230093ff-7807-47a4-a1da-847c90904aa8.jpg)
