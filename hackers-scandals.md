@@ -22,3 +22,19 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 ***
 
 **[Fear 😣 😨 😰](https://en.wikipedia.org/wiki/Fear) is a result of [ignorance ☠](https://en.wikipedia.org/wiki/Ignorance) which is demolished 💣 💥 🤜 🕳 via [legal education and science 📚 📝](https://en.wikipedia.org/wiki/Education).**
+
+***
+
+![17739b6a45ff4e9fa60536606596ba173fcb14058b126f46b628dc7_rw_1920](https://user-images.githubusercontent.com/17825804/223160843-50a4d1d3-9dad-496a-8c03-194a91bdd961.jpg)
+
+![2541048](https://user-images.githubusercontent.com/17825804/223160920-230093ff-7807-47a4-a1da-847c90904aa8.jpg)
+
+![150925125209-homer-simpson-narcolepsy-season-three-mss-orig-00005828](https://user-images.githubusercontent.com/17825804/223160962-8eb84c37-eeac-483e-b8ec-f3b1488f7393.jpg)
+
+![budget-2022](https://user-images.githubusercontent.com/17825804/223161022-77c8359d-3e52-4d2d-ad80-4653ee5242ea.png)
+
+![How-Criminals-are-Using-AI-to-Social-Engineer-Your-Users](https://user-images.githubusercontent.com/17825804/223161067-bba506a8-5a77-4f38-8f82-ab031c0ebb55.jpg)
+
+![minions-rise-of-gru](https://user-images.githubusercontent.com/17825804/223161113-c2d2bfeb-8191-4f8c-b669-6cbe2ec14c32.png)
+
+![hsgRkCsVURdKErxaYcjzQK](https://user-images.githubusercontent.com/17825804/223161152-ef8077bc-6959-4b01-99dc-ea7594a43efa.jpg)
