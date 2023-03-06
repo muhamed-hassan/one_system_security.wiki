@@ -1,7 +1,13 @@
 # The origin of those fagots is jiggling with devils besides living in a fantasy world.
 
+Allah (The god) always protects us as long as we believe in him and do good deeds. once we become disbelievers savage dogs, then our privacy will be violated badly via his ARMY before the security authorities universally. 
+
+***
+
 ### [Video 0](https://youtu.be/7yOaeDVQn1g)
 
 ### [Video 1](https://www.youtube.com/watch?v=TVnx5--j8vk)
 
 ### [Video 2](https://www.youtube.com/watch?v=PIaqyTlYWTg)
+
+### [Video 3](https://www.youtube.com/watch?v=R3p_fe0m-YY)
