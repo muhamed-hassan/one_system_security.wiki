@@ -16,3 +16,9 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 * What is the benefit of destruction shit 💩 which is done via this fagot, kids 😇.
 
 ### [Video 5](https://www.youtube.com/watch?v=8FdvWuSl7eY)
+
+### [Video 6](https://www.youtube.com/watch?v=j7BVMYcdPxs)
+
+***
+
+**[Fear](https://en.wikipedia.org/wiki/Fear) is a result of [ignorance](https://en.wikipedia.org/wiki/Ignorance) which is demolished via [legal education and science](https://en.wikipedia.org/wiki/Education).**
