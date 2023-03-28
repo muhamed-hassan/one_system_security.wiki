@@ -58,7 +58,7 @@
 
 ### Example: University system
 
-1 network with n sub-networks planned via `network engineers` during the [design phase](https://en.wikipedia.org/wiki/Systems_development_life_cycle#Design) using the help of [`Internal IT Unit`](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#organization-chart).
+1 network with n sub-networks planned via `network engineers` during the [design phase](https://en.wikipedia.org/wiki/Systems_development_life_cycle#Design) using the help of [`Internal IT Unit`](https://github.com/muhamed-hassan/internal-it-unit).
 
 Users-db should be planned within the network of the internal system.
  
