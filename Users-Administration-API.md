@@ -9,13 +9,16 @@
 - **Request:**
   - Body: `{systemActorId: unsigned int32, username: text, password: text, name: text, mobile: text, email: text}`
     - `username` is required
-    - `password` is required 
-    - `password` should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
+    - `password` 
+      - is required 
+      - should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
     - `name` is required
-    - `mobile` is required
-    - `mobile` is invalid => Pattern `(01)[0-9]{9}`
-    - `email` is required
-    - `email` is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
+    - `mobile` 
+      - is required
+      - is invalid => Pattern `(01)[0-9]{9}`
+    - `email` 
+      - is required
+      - is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
   - Headers:
     - Content-Type: `application/json`
 - **Response:** 
