@@ -1,6 +1,6 @@
 # The origin of those [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) is [jiggling 🤡 🙀 with devils 😈](https://www.youtube.com/watch?v=63zSjR_nhNI) besides living in a fantasy world.
 
-Allah (The god) always protects us as long as we believe in him and do good deeds. once we become disbelievers savage dogs, then our privacy will be violated badly via his ARMY before the security authorities universally. 
+Allah (The god) always protects us as long as we believe in him and do good deeds. once we become [disbelievers savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents), then our privacy will be violated badly via his ARMY before the security authorities universally. 
 
 ***
 
