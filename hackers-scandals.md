@@ -22,6 +22,8 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ### [Video 6](https://www.youtube.com/watch?v=j7BVMYcdPxs)
 
+### [Ignorants advice to be a data entry employee without a university degree](https://youtu.be/oZik4jrB3wE)
+
 ***
 
 **[Fear 😣 😨 😰](https://en.wikipedia.org/wiki/Fear) is a result of [ignorance ☠](https://en.wikipedia.org/wiki/Ignorance) which is demolished 💣 💥 🤜 🕳 via [legal education and science 📚 📝](https://en.wikipedia.org/wiki/Education).**
