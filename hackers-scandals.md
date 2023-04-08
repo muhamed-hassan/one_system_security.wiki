@@ -52,4 +52,10 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ![230155906-25599258-ba24-4b8d-9313-df0226f30724](https://user-images.githubusercontent.com/17825804/230618914-38767c35-43c8-489c-b0b3-e8093afdee73.png)
 
+![PO3FgWPqEojoZV4kbtGvNXfO](https://user-images.githubusercontent.com/17825804/230721121-701198ae-af74-4ea3-8f07-19ac3c9535c8.png)
+
+![40951528-Female_Bank_Robbers_Intro](https://user-images.githubusercontent.com/17825804/230721124-059bf830-c3c9-4be5-ae39-26ccdc820d69.jpg)
+
+![heist_shutterstock_764392606](https://user-images.githubusercontent.com/17825804/230721125-e9e1cb70-36a6-48c0-b2e5-76012c44f4a3.png)
+
 ![dangH169-keepaway__64118](https://user-images.githubusercontent.com/17825804/230618938-59b223f3-d557-4d87-ad04-f3ed31ff3ae8.png)
