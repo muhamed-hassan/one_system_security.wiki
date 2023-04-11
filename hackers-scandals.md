@@ -12,6 +12,8 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 * [Ninja 2](https://youtu.be/RNTaeAT1peA)
 
+* [Ninja 3](https://www.youtube.com/watch?v=DOIDVDdyoz0)
+
 ### [Video 0](https://youtu.be/7yOaeDVQn1g)
 
 ### [Video 1](https://www.youtube.com/watch?v=TVnx5--j8vk)
