@@ -7,19 +7,20 @@
 - **Controller:** `UserController`
 - **POST** `/v1/users`
 - **Request:**
-  - Body: `{systemActorId: unsigned int32, username: text, password: text, name: text, mobile: text, email: text}`
-    - Constraints:
-      - `username` is required
+  - Body: `{systemActorId: unsigned int32, password: text, name: text, mobile: text, email: text}`
+    - [Constraints](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/interfaces/rest/controllers/Validator.java) `Validator::validate(newUser: NewUser)`:
       - `password` 
         - is required 
         - should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
-      - `name` is required
+      - `name` 
+        - is required
+        - name contains invalid characters and shall contain letters only with maximum of 100 => Pattern `[a-zA-Z\\ ]{5,100}`
       - `mobile` 
         - is required
-        - is invalid => Pattern `(01)[0-9]{9}`
+        - mobile contains invalid characters and shall be in this form 01123456789 => Pattern `(01)[0-9]{9}`
       - `email` 
         - is required
-        - is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
+        - email format is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
   - Headers:
     - Content-Type: `application/json`
 - **Response:** 
@@ -31,7 +32,7 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"systemActorId": "1", "username": "user_zzz", "password": "1234ZZqw", "name": "user zzz", "mobile": "01123455999", "email": "user_zzz@university.com"}' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/users
+curl --verbose --data '{"systemActorId": "1", "password": "1234ZZqw", "name": "user zzz", "mobile": "01123455999", "email": "user_zzz@university.com"}' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/users
 ```
 
 > **Endpoint response example:**
