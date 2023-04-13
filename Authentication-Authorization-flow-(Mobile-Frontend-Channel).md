@@ -10,7 +10,7 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-**`Hint:`** 
+### **`Hint:`** 
 
 * [JWT-Token](https://en.wikipedia.org/wiki/JSON_Web_Token) is stored in [file-system](https://en.wikipedia.org/wiki/File_system) 
 
