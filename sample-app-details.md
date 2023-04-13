@@ -1,7 +1,3 @@
-### [`Used DB Instance Configs`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/resources/application.properties)
-
-***
-
 ### Users in action to access the endpoints after register them using the [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
 
 username_x/1234AAaa => Type 1
