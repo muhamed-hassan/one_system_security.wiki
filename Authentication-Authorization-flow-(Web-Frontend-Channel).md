@@ -10,9 +10,10 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-**`Hint:`** 
+### **`Hint:`** 
 
 * [JWT-Token](https://en.wikipedia.org/wiki/JSON_Web_Token) is stored in [local-storage](https://en.wikipedia.org/wiki/Web_storage#Local_and_session_storage)
+  - [Local storage tutorial](https://www.w3schools.com/jsref/prop_win_localstorage.asp)
 
 * Upon logout you can remove the JWT-Token from local-storage or keep it for future usage based on UI/UX Designer analysis
 
