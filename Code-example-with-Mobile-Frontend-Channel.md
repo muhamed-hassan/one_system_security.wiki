@@ -56,3 +56,13 @@ System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
 
 **Used Java version is 11**
 
+***
+
+### Extras:
+
+This class represents a [**parent client class**](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java) that should be inherited via any class which shall call the backend.
+
+**In action:** `1 parent client class` => `N child client classes`
+
+[Example.](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system/src/main/java/poc/integration/clients)
+
