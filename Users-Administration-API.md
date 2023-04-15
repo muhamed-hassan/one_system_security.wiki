@@ -1,3 +1,9 @@
+# [Use case diagram:](https://en.wikipedia.org/wiki/Use_case_diagram)
+
+![Use Case Diagram - Users-Administration-API](https://user-images.githubusercontent.com/17825804/232245969-08d5d069-89a4-413f-adde-486c49212b99.png)
+
+***
+
 ### [`UserController.register()`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/interfaces/rest/controllers/UserController.java)
 
 - **Controller:** `UserController`
