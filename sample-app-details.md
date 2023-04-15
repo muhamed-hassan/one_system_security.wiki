@@ -1,3 +1,9 @@
+# [Use case diagram:](https://en.wikipedia.org/wiki/Use_case_diagram)
+
+![Use Case Diagram - sample-app](https://user-images.githubusercontent.com/17825804/232246009-07044d7f-73a6-492d-a475-91a8c6430035.png)
+
+***
+
 ### Users in action to access the endpoints after register them using the [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
 
 username_x/1234AAaa => Type 1
