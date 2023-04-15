@@ -8,6 +8,11 @@
 
 ***
 
+# Prerequisites:
+[CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
+
+***
+
 # [Proof](https://en.wikipedia.org/wiki/Mathematical_proof):-
 
 ### Securing frontend channels ([Web](https://en.wikipedia.org/wiki/Front-end_web_development) | [Mobile](https://en.wikipedia.org/wiki/Mobile_app_development)) of the system using Authentication/Authorization mechanisms: [**`Hint`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#adopted-architecture-overview)
@@ -22,4 +27,3 @@
 # Imagined LOGIN-FORM to do the Authentication:
 
 ![vector-web-login-form-template](https://user-images.githubusercontent.com/17825804/213735152-686be112-6052-4991-88b2-bbc7d8e4d659.png)
-
