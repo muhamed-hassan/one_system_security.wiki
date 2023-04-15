@@ -64,7 +64,7 @@ This class represents a [**parent client class**](https://github.com/muhamed-has
 
 **In action:** `1 parent client class` => `N child client classes`
 
-[Example](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system/src/main/java/poc/integration/clients) and note that this one shall add the usage of JWT-Token usage.
+[Example](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system/src/main/java/poc/integration/clients) and note that this one shall add the usage of JWT-Token.
 
 
 
