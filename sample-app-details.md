@@ -1,6 +1,6 @@
 # [Use case diagram:](https://en.wikipedia.org/wiki/Use_case_diagram)
 
-![Use Case Diagram - sample-app](https://user-images.githubusercontent.com/17825804/232246009-07044d7f-73a6-492d-a475-91a8c6430035.png)
+![Use Case Diagram - sample-app](https://user-images.githubusercontent.com/17825804/232246216-23065a01-0a3d-4c2b-867e-e7f1d94d4de9.png)
 
 ***
 
