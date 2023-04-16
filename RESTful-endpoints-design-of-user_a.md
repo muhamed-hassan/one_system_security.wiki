@@ -105,11 +105,52 @@ xleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw
 < Date: Sun, 16 Apr 2023 08:50:38 GMT
 < {"body":"username_x"}
 ```
+
 ***
 
 ### Force exception:
 
-TODO
+- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/interfaces/rest/controllers/SampleController.java)
+- **GET** `/v1/resources/forced-exception`
+- **Request:**
+  - Headers:
+    - Accept: `application/json`
+- **Response:** 
+  - HttpStatus: 500
+
+> **Endpoint request example:** 
+
+```
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjgxNzE5ODI5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uY
+W1lX3gzIl19._LeHG1qxI122LxleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw" --header "Accept: application/json" --request GET http://localhost:8080/v1/resources/forced-exception
+```
+
+> **Endpoint response example:**
+
+```
+> GET /v1/resources/forced-exception HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjgxNzE5ODI5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19._LeHG1qxI122L
+xleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw
+> Accept: application/json
+>
+
+< HTTP/1.1 500 Internal Server Error
+< Server: Apache-Coyote/1.1
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=63ACC9E61C435EE708C4B28FDC2074FA; Path=/; HttpOnly
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sun, 16 Apr 2023 08:57:49 GMT
+< Connection: close
+< {"error":"forced exception => getWithException()"}
+```
 
 
 
