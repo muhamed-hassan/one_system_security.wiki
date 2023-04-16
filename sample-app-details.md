@@ -8,9 +8,9 @@
 
 ### Users in action to access the endpoints after register them using the [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
 
-username_x/1234AAaa => Type 1
+username_x/1234AAaa => Type 1 => `user_a`
 
-username_y/1234AAaa => Type 2
+username_y/1234AAaa => Type 2 => `user_b`
 
 ***
 
