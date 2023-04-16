@@ -3,7 +3,7 @@
 - **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 - **POST** `/authenticate`
 - **Request:**
-  - Body: `{username: text, password: text}`
+  - Body: `username: text, password: text` as form-submission
     - Constraints:
       - `username` 
         - is required 
