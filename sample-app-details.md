@@ -1,8 +1,6 @@
-# [Use case diagram:](https://en.wikipedia.org/wiki/Use_case_diagram)
-
 ![Use Case Diagram - sample-app](https://user-images.githubusercontent.com/17825804/232246216-23065a01-0a3d-4c2b-867e-e7f1d94d4de9.png)
 
-[**`RESTful endpoints design of user_a`**](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-endpoints-design-of-user_a)
+### [`RESTful endpoints design of user_a`](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-endpoints-design-of-user_a)
 
 ***
 
