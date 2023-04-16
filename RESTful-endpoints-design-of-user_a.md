@@ -59,7 +59,46 @@ After valid login, you can access multiple endpoints based on your system-actor-
 
 ### Post a new message:
 
-TODO
+- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/interfaces/rest/controllers/SampleController.java)
+- **POST** `/v1/resources`
+- **Request:**
+  - Body: `{body: text}`
+  - Headers:
+    - Content-Type: `application/json`
+- **Response:** 
+  - HttpStatus: 204
+
+> **Endpoint request example:** 
+
+```
+curl --verbose --data '{"body": "hello"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjgxNzE5ODI5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW
+5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19._LeHG1qxI122LxleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw" --header "Content-Type: application/json" --request POST http://localhost:8080/v1/resources
+```
+
+> **Endpoint response example:**
+
+```
+> POST /v1/resources HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: */*
+> Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjgxNzE5ODI5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19._LeHG1qxI122L
+xleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw
+> Content-Type: application/json
+> Content-Length: 17
+>
+
+< HTTP/1.1 204 No Content
+< Server: Apache-Coyote/1.1
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=E475B6DDD3AADA304F3037337B04AA53; Path=/; HttpOnly
+< Date: Sun, 16 Apr 2023 09:03:13 GMT
+```
 
 ***
 
