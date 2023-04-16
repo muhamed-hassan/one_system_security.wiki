@@ -1,10 +1,6 @@
-# [Use case diagram:](https://en.wikipedia.org/wiki/Use_case_diagram)
-
 ![Use Case Diagram - Users-Administration-API](https://user-images.githubusercontent.com/17825804/232245969-08d5d069-89a4-413f-adde-486c49212b99.png)
 
-***
-
-### [RESTful Endpoints Design](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-Endpoints-design-of-Users-Administration-API)
+### [`RESTful endpoints design`](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-Endpoints-design-of-Users-Administration-API)
 
 ***
 
