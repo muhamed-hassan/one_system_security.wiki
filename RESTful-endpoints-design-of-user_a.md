@@ -57,19 +57,57 @@ After valid login, you can access multiple endpoints based on your system-actor-
 ***
 ***
 
-### Post a new message
+### Post a new message:
 
 TODO
 
 ***
 
-### Get message contains authenticated user name 
+### Get message contains authenticated user name: 
 
-TODO
+- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/interfaces/rest/controllers/SampleController.java)
+- **GET** `/v1/resources`
+- **Request:**
+  - Headers:
+    - Accept: `application/json`
+- **Response:** 
+  - HttpStatus: 200
 
+> **Endpoint request example:** 
+
+```
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjgxNzE5ODI5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uY
+W1lX3gzIl19._LeHG1qxI122LxleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw" --header "Accept: application/json" --request GET http://localhost:8080/v1/resources
+```
+
+> **Endpoint response example:**
+
+```
+> GET /v1/resources HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjgxNzE5ODI5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19._LeHG1qxI122L
+xleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw
+> Accept: application/json
+>
+
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=8A5BC1FFB0E136F71AA8FCDB12CF704A; Path=/; HttpOnly
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sun, 16 Apr 2023 08:50:38 GMT
+< {"body":"username_x"}
+```
 ***
 
-### Force exception
+### Force exception:
 
 TODO
 
