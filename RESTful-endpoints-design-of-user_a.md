@@ -1,9 +1,9 @@
-# 1. Login
+# 1. Login which is considered a form-submission via the [frontend channels UI (WEB | MOBILE)](https://github.com/muhamed-hassan/one_system_security_poc/wiki#imagined-login-form-to-do-the-authentication)
 
 - **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 - **POST** `/authenticate`
 - **Request:**
-  - Body: `username: text, password: text` as form-submission
+  - Body: `form-key-1=username_value, form-key-2=password_value`
     - Constraints:
       - `username` 
         - is required 
@@ -12,7 +12,7 @@
   - Headers:
     - Content-Type: `application/x-www-form-urlencoded`
 - **Response:** 
-  - Header: `Authorization: Bearer <JWT-TOKEN>` where **<JWT-TOKEN>** will have the accessible UI-screens based on **source-device-type request-header** in a decoded form
+  - Header: `Authorization: Bearer <JWT-TOKEN>` where **<JWT-TOKEN>** we will have the accessible UI-screens based on **source-device-type request-header** in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
   - Accessible UI-screens
