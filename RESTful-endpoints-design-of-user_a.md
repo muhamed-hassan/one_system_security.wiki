@@ -48,3 +48,30 @@ xleaqGEKhb4B-n3Pjp3sAKlSTp_kgstiAMsIajgf4uOWLa0aYtZIik7r-rIuOJY1ht0C6RBzw
 < Content-Length: 0
 < Date: Sun, 16 Apr 2023 08:23:49 GMT
 ```
+
+***
+***
+
+After valid login, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+
+***
+***
+
+### Post a new message
+
+TODO
+
+***
+
+### Get message contains authenticated user name 
+
+TODO
+
+***
+
+### Force exception
+
+TODO
+
+
+
