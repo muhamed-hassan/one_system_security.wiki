@@ -15,7 +15,7 @@
   - Header: `Authorization: Bearer <JWT-TOKEN>` where **<JWT-TOKEN>** we will have the accessible UI-screens based on **source-device-type request-header** in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
-  - Accessible UI-screens
+  - Accessible UI-screens => **screen_name_x1,screen_name_x2,screen_name_x3**
 
 > **Endpoint request example:** 
 
