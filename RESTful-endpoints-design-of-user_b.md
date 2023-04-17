@@ -59,7 +59,41 @@ After valid login, you can access multiple endpoints based on your system-actor-
 
 ### Try DELETE http-verb:
 
-TODO
+- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/interfaces/rest/controllers/SampleController.java)
+- **DELETE** `/v1/resources`
+- **Request:**
+- **Response:** 
+  - HttpStatus: 204
+
+> **Endpoint request example:** 
+
+```
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjgxODM5Mjk4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uY
+W1lX3g2Il19.kLviCzV3YV0igswC3c3EXSXG3SIWSIcE0ryetJlgZeDu9Fco164B7upeYYAqm2q9VkssRMtJbtUlG2INZLa8jw" --request DELETE http://localhost:8080/v1/resources
+```
+
+> **Endpoint response example:**
+
+```
+> DELETE /v1/resources HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.83.1
+> Accept: */*
+> Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjgxODM5Mjk4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.kLviCzV3YV0ig
+swC3c3EXSXG3SIWSIcE0ryetJlgZeDu9Fco164B7upeYYAqm2q9VkssRMtJbtUlG2INZLa8jw
+>
+
+< HTTP/1.1 204 No Content
+< Server: Apache-Coyote/1.1
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Set-Cookie: JSESSIONID=963AB349105DD706E9A73594A99B2D03; Path=/; HttpOnly
+< Date: Mon, 17 Apr 2023 17:45:47 GMT
+```
 
 ***
 
