@@ -56,3 +56,14 @@ After valid login, you can access multiple endpoints based on your system-actor-
 
 ***
 ***
+
+### Try DELETE http-verb:
+
+TODO
+
+***
+
+### Try PUT http-verb:
+
+TODO
+
