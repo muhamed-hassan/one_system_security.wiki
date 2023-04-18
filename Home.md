@@ -13,6 +13,12 @@
 
 ***
 
+# References:
+
+* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
+
+***
+
 # [Proof](https://en.wikipedia.org/wiki/Mathematical_proof):-
 
 ### Securing frontend channels ([Web](https://en.wikipedia.org/wiki/Front-end_web_development) | [Mobile](https://en.wikipedia.org/wiki/Mobile_app_development)) of the system using Authentication/Authorization mechanisms: [**`Hint`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#adopted-architecture-overview)
