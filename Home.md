@@ -17,6 +17,8 @@
 
 * [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
 
+* [Information Security](https://en.wikibooks.org/wiki/Information_Security_in_Education/Print_version)
+
 * [Computer Networking, A Top-Down Approach](https://github.com/muhamed-hassan/internal-it-unit/files/10742099/Kurose.J.Ross.K.-.Computer.Networking.A.Top-Down.Approach.8th.Edition.-.2021.pdf)
 
 * [Computer, Network, Software, and Hardware Engineering with Applications](https://github.com/muhamed-hassan/internal-it-unit/files/10742115/Schneidewind.N.F.-.Computer.Network.Software.and.Hardware.Engineering.with.Applications.-.2012.pdf)
