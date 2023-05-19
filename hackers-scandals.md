@@ -69,7 +69,7 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ![giphy](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/8e017323-eab2-48e7-8951-18f176dff7f4)
 
-![2541048](https://user-images.githubusercontent.com/17825804/223160920-230093ff-7807-47a4-a1da-847c90904aa8.jpg)
+![shutterstock_505066678](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/3ad0a2b3-b4a1-4c69-854b-2d7082743064)
 
 ![150925125209-homer-simpson-narcolepsy-season-three-mss-orig-00005828](https://user-images.githubusercontent.com/17825804/223160962-8eb84c37-eeac-483e-b8ec-f3b1488f7393.jpg)
 
