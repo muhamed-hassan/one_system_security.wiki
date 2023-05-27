@@ -1,4 +1,4 @@
-![rev-1-BARBIE-TP-0006_High_Res_JPEG](https://user-images.githubusercontent.com/17825804/231094068-1ee93e92-477f-4347-be82-fee6f27f04d2.png)
+![giphy](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/525c7fa6-fb15-46c5-bfd1-18ff634ec8cd) ![giphy (1)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/28515278-e581-49e9-9b42-6ccbf0974cb8)
 
 ***
 
