@@ -73,6 +73,8 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ![giphy (1)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/59a6b7af-2c70-49fe-afe3-8ce8182280e7)
 
+![giphy](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/0af8fdb8-4aee-4b94-abcd-41cd0e967516)
+
 ![watch-dogs-2-successfully-ditches-ubisofts-towers-for-a-fresh-fun-open-world-147732483718](https://user-images.githubusercontent.com/17825804/223179766-e54fc276-07e8-4dda-a0ac-e65abc7fc0ae.jpg)
 
 ![shutterstock_505066678](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/3ad0a2b3-b4a1-4c69-854b-2d7082743064)
