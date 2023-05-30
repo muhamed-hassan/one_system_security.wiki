@@ -10,7 +10,7 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ***
 
-### [Speed typing has no existence in real life. It belongs to countryside savage people who have no brain to think before taking any action at all.](https://youtu.be/lK1l_OD84x4)
+### [Speed typing has no existence in real life. It belongs to countryside savage people who have no brain to think before taking any action at all.](https://youtu.be/QAb3ATOpBpE)
 
 * [Ninja 0](https://youtu.be/zrE7X8GKAFM)
 
