@@ -8,6 +8,8 @@
 
 Allah (The god) always protects us as long as we believe in him and do good deeds. once we become [disbelievers savage dogs](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents), then our privacy will be violated badly via his ARMY before the security authorities universally. 
 
+What is the benefit of destruction-shit 💩 which is done via those fagots AKA hackers, kids 😇.
+
 ***
 
 ### [Speed typing has no existence in real life. It belongs to countryside savage people who have no brain to think before taking any action at all.](https://youtu.be/QAb3ATOpBpE)
@@ -52,12 +54,9 @@ Allah (The god) always protects us as long as we believe in him and do good deed
 
 ### [Video 3](https://www.youtube.com/watch?v=R3p_fe0m-YY)
 
-### [Video 4](https://www.youtube.com/watch?v=Yee9bE_MBFc)
-* What is the benefit of destruction shit 💩 which is done via this fagot, kids 😇.
+### [Video 4](https://www.youtube.com/watch?v=8FdvWuSl7eY)
 
-### [Video 5](https://www.youtube.com/watch?v=8FdvWuSl7eY)
-
-### [Video 6](https://www.youtube.com/watch?v=j7BVMYcdPxs)
+### [Video 5](https://www.youtube.com/watch?v=j7BVMYcdPxs)
 
 ### [Ignorants advice to be a data entry employee without a university degree](https://youtu.be/oZik4jrB3wE)
 
