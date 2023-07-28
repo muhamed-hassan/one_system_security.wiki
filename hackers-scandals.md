@@ -50,6 +50,8 @@ What is the benefit of destruction-shit 💩 which is done via those fagots AKA 
 
 * [Ninja 15](https://youtu.be/MR-jR0IAIQs)
 
+* [Ninja 16](https://youtu.be/BAx0LI6NnNg)
+
 ### [Video 0](https://youtu.be/7yOaeDVQn1g)
 
 ### [Video 1](https://www.youtube.com/watch?v=TVnx5--j8vk)
