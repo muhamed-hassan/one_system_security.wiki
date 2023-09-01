@@ -20,13 +20,11 @@
 ### Example:
 
 * [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API): It's used here to write properly over this DB instance for integration purposes as mentioned before
-   - in real world scenario: 
-     - it should be written in [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) as a REST API made for that purpose. Just follow [SRP](https://en.wikipedia.org/wiki/Single-responsibility_principle) and [KISS](https://en.wikipedia.org/wiki/KISS_principle). Just check the above points.
-     - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
    - `username` shall be generated based on `name` to be unique which will be used later during login
      - Example: (namePart)(\_namePart)*
        - Where `namePart` can be firstName, secondName and so on ...
        - Generated `username` example from "[Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)" => **nikola_tesla** and in case of name duplication the generated username will be **nikola_tesla1** and so  on ...
+    - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
    - unsecured [out of scope]
    - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
 * [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/wiki/sample-app-details): Mimics a **single business activity** which comes from an entity that is subject to a governing system AKA manual-information-system which is about to be automated NOT from DARK MAGIC [SAAS](https://en.wikipedia.org/wiki/Software_as_a_service) theory like cow milk bottles 🤣 who came to the light from barbarians magicians who watches a lot of their dirty business movies AKA GANGS MAFIA in the hell before their life time. Something real and bloody authentic 💪
