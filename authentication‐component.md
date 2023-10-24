@@ -18,4 +18,4 @@ For more details check this [file](https://github.com/muhamed-hassan/one_system_
 
 ***
 
-Login endpoint (username/password) => [/authenticate](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java) which is stored in **system_security_configuration** table within DB.
+[Login endpoint (username/password)](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authenticate-endpoint-design) => **/authenticate** which is stored in **system_security_configuration** table within DB.
