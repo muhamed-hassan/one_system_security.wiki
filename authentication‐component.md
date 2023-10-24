@@ -1,3 +1,6 @@
+![Use Case Diagram - authentication-component](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/562d3c2c-2719-44f8-83b9-cb1d8b3a3a2f)
+
+***
 
 ### Users in action to access the endpoints after register them using the [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
 
