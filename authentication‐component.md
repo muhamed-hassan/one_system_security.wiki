@@ -1,1 +1,14 @@
-TODO
+
+### Users in action to access the endpoints after register them using the [users_administration_api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api)
+
+username_x/1234AAaa => Type 1 => `user_a`
+
+username_y/1234AAaa => Type 2 => `user_b`
+
+***
+
+We use a custom request-header `Device-Type: WEB` on login to differentiate the source-device-type like a browser opened from a computer or a mobile app ([*.apk](https://en.wikipedia.org/wiki/Apk_(file_format))) installed over android-based-device, so later the frontend channel will have the accessible UI-screens AKA **Authorization Level Per System-Actor** decoded from the JWT-Token which is used from the incoming response based on the source-device-type. 
+
+For more details check this [file](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java).
+
+**source-device-type** request-header can be either `Device-Type: WEB` OR `Device-Type: MOBILE`
