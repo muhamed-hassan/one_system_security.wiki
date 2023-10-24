@@ -19,3 +19,5 @@ For more details check this [file](https://github.com/muhamed-hassan/one_system_
 ***
 
 [Login endpoint (username/password)](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authenticate-endpoint-design) => **/authenticate** which is stored in **system_security_configuration** table within DB.
+
+Login which is considered a form-submission via the [frontend channels UI (WEB | MOBILE)](https://github.com/muhamed-hassan/one_system_security_poc/wiki#imagined-login-form-to-do-the-authentication).
