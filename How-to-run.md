@@ -11,12 +11,13 @@
   - Run using:
     - Terminal: `./mvnw clean package spring-boot:run` **OR**
     - IDE: Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/Launcher.java)
-* [sample-app](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/sample-app) => This one shall simulate a REST-API-SERVICE [represents a single business activity upon applying automation from a manual-system] which interacts with the frontend channels:
-  - [Connection configuration](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/resources/application.properties):
-    - ![image](https://user-images.githubusercontent.com/17825804/231869885-c3a878ae-dcc0-4a06-bc2f-85d9b4110e3d.png)
+* business components that represents a single business activity per one upon applying automation from a manual-system which interacts with the frontend channels have below common configuration:
+  - ![image](https://user-images.githubusercontent.com/17825804/231869885-c3a878ae-dcc0-4a06-bc2f-85d9b4110e3d.png)
+  - [business-component-1](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-1/src/main/resources/application.properties)
+  - [business-component-2](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-2/src/main/resources/application.properties)
   - Run using:
     - Terminal: `./mvnw clean package spring-boot:run` **OR**
-    - IDE: Launch the app using the [**`main()`**](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/sample-app/src/main/java/com/poc/Launcher.java)
+    - IDE: Launch the app using the **`main()`**
 
 ***
 
