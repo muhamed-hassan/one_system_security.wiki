@@ -6,4 +6,4 @@
 
 # user-b:
 
-TODO
+![Use Case Diagram - user_b - business-component-1](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/823ace46-be41-4e38-b17e-e23bdab5a56d)
