@@ -9,7 +9,7 @@ After valid login using [authentication-component](https://github.com/muhamed-ha
 - **DELETE** `/business-component-2/resources`
 - **Request:**
 - **Response:** 
-  - HttpStatus: 204
+  - HttpStatus: 502
 
 > **Endpoint request example:** 
 
