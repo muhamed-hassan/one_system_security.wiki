@@ -1,4 +1,4 @@
-# user-a:
+# `user-a` for WEB-view tests:
 
 - **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 - **POST** `/authenticate`
@@ -56,7 +56,7 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 ***
 ***
 
-# user-b:
+# `user-b` for MOBILE-view tests:
 
 - **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 - **POST** `/authenticate`
@@ -79,7 +79,7 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --header "Content-Type: application/json" --header "Device-Type: WEB" --request POST http://localhost:8081/authenticate
+curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --header "Content-Type: application/json" --header "Device-Type: MOBILE" --request POST http://localhost:8081/authenticate
 ```
 
 > **Endpoint response example:**
@@ -90,7 +90,7 @@ curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --h
 > User-Agent: curl/7.83.1
 > Accept: */*
 > Content-Type: application/json
-> Device-Type: WEB
+> Device-Type: MOBILE
 > Content-Length: 52
 >
 
@@ -106,7 +106,7 @@ curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --h
 < Pragma: no-cache
 < Expires: 0
 < X-Frame-Options: DENY
-< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNzE0NjM5OTM2LCJyb2wiOlsic2NyZWVuX25hbWVfeDR8TU9CSUxFIiwic2NyZWVuX25hbWVfeDV8TU9CSUxFIiwic2NyZWVuX25hbWVfeDZ8TU9CSUxFIl19.KoLmTtU8vW0d-opkiKql2p8q4-u1EtQ9BGsmXtXrdzaxYz2KzpwEP6j1jledIfESEJ7zQAEkUpNRfvFR-shfrA
+< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNzE0NjQyODI3LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.vZH0OhUYEi6wL1ooXbOv0-52X7LaUDBJFhi0BfCJfXg2EmKz0g7bDmtXZn9nIobEroqqFljc9HmwRyBhzK5BPg
 < Content-Length: 0
-< Date: Wed, 01 May 2024 08:52:16 GMT
+< Date: Wed, 01 May 2024 09:40:27 GMT
 ```
