@@ -61,14 +61,15 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 - **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
 - **POST** `/authenticate`
 - **Request:**
-  - Body: `form-key-1=username_value, form-key-2=password_value`
+  - Body: `{username: text, password: text}`
     - Constraints:
       - `username` 
         - is required 
       - `password` 
         - is required 
   - Headers:
-    - Content-Type: `application/x-www-form-urlencoded`
+    - Content-Type: `application/json`
+    - Device-Type: `WEB`
 - **Response:** 
   - Header: `Authorization: Bearer <JWT-TOKEN>` where **<JWT-TOKEN>** we will have the accessible UI-screens based on **source-device-type request-header** in a decoded form
   - HttpStatus: 200
