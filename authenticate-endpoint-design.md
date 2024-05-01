@@ -79,7 +79,7 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data "username=username_y" --data "password=1234AAaa" --header "Content-Type: application/x-www-form-urlencoded" --header "Device-Type: MOBILE" --request POST http://localhost:8081/authenticate
+curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --header "Content-Type: application/json" --header "Device-Type: WEB" --request POST http://localhost:8081/authenticate
 ```
 
 > **Endpoint response example:**
@@ -89,21 +89,24 @@ curl --verbose --data "username=username_y" --data "password=1234AAaa" --header 
 > Host: localhost:8081
 > User-Agent: curl/7.83.1
 > Accept: */*
-> Content-Type: application/x-www-form-urlencoded
-> Device-Type: MOBILE
-> Content-Length: 37
+> Content-Type: application/json
+> Device-Type: WEB
+> Content-Length: 52
 >
 
 < HTTP/1.1 200 OK
 < Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
 < X-Content-Type-Options: nosniff
 < X-XSS-Protection: 1; mode=block
 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
 < Pragma: no-cache
 < Expires: 0
 < X-Frame-Options: DENY
-< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjgxODM5Mjk4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInN
-jcmVlbl9uYW1lX3g2Il19.kLviCzV3YV0igswC3c3EXSXG3SIWSIcE0ryetJlgZeDu9Fco164B7upeYYAqm2q9VkssRMtJbtUlG2INZLa8jw
+< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNzE0NjM5OTM2LCJyb2wiOlsic2NyZWVuX25hbWVfeDR8TU9CSUxFIiwic2NyZWVuX25hbWVfeDV8TU9CSUxFIiwic2NyZWVuX25hbWVfeDZ8TU9CSUxFIl19.KoLmTtU8vW0d-opkiKql2p8q4-u1EtQ9BGsmXtXrdzaxYz2KzpwEP6j1jledIfESEJ7zQAEkUpNRfvFR-shfrA
 < Content-Length: 0
-< Date: Mon, 17 Apr 2023 17:34:58 GMT
+< Date: Wed, 01 May 2024 08:52:16 GMT
 ```
