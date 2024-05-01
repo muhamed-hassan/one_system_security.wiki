@@ -23,6 +23,8 @@ console.log('> jwtTokenExpirationTime => ' + jwtTokenExpirationTime);
 /* Session period formula:
 * =======================
 * var sessionPeriod = jwtTokenExpirationTime - Date.now();
+* 
+* # is checked before accessing any screen (page) to do a fair logout-decision
 */
 ```
 
