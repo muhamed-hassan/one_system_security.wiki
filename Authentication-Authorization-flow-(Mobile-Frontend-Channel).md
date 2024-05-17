@@ -17,7 +17,8 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
     - [Java Files](https://www.w3schools.com/java/java_files.asp)
     - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
     - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
-    - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp) 
+    - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
+  - Create folder named **`appName-security`** on file-system to store the JWT-Token in it.
 
 * Upon logout you can remove the JWT-Token from file-system or keep it for future usage based on UI/UX Designer analysis
 
