@@ -18,7 +18,8 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
     - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
     - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
     - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
-  - Create folder named **`appName-security`** on file-system to store the JWT-Token in it.
+  - For each automated-system, do as below:
+    - Write the JWT-Token that is named **`appName-jwtToken`** under a directory named **`external-apps-jwt-store`** on file-system.
 
 * Upon logout remove the JWT-Token from file-system.
 
