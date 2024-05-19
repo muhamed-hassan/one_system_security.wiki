@@ -1,5 +1,7 @@
 [**`Top 10 Hacker Movies`**](https://youtu.be/fDjNmXxheio)
 
+After bankruptcy if they had money, they might move to [AMAZING-AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world).
+
 ***
 
 ![giphy](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/525c7fa6-fb15-46c5-bfd1-18ff634ec8cd) 
