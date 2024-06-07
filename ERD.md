@@ -1,6 +1,6 @@
 ### **[`Entity Relational Model:`](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)**
 
-![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/078fa753-ee78-4e8d-8906-0aaef28d9982)
+![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/ERD%20-%201%20System%20Boundary%20(Authentication%20-%20Authorization).png)
 
 ### Implementation details can be found [here](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db)
 * Create [`Schema`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/db/schema.sql) [DB Skeleton] and initialize it. 
