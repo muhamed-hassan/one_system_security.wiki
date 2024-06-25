@@ -1,4 +1,4 @@
-![Dragonseraphina](https://user-images.githubusercontent.com/17825804/223045544-9a7e4bbc-b4bb-40c5-b232-0c49e37fc0e8.png)
+![dhb75bb-08b1f0e9-6280-42e6-ab73-f44540338cbe](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/66342ec1-41d7-4ec8-871d-8f0d946bcaff)
 
 ![Chinese_dragon_asset_heraldry svg](https://user-images.githubusercontent.com/17825804/223046336-91f03c0a-f06a-4999-8f01-07b8d278ea14.png)
 
