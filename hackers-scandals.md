@@ -12,6 +12,8 @@ After bankruptcy if they had money, they might move to [AMAZING-AI](https://gith
 
 ![noraj-kali-linux-backtrack-the-rebirth-v1-1-by-zeroxproject-d6xvnvw](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/82ea3e59-174d-4c3d-b5af-30c48a19680a)
 
+![cyber-security_page-0001](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/675c74b7-56d2-437f-9d3d-77dce50c4081)
+
 ***
 
 # The origin of those [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) is [jiggling 🤡 🙀 with devils 😈](https://www.youtube.com/watch?v=63zSjR_nhNI) besides living in a fantasy world.
