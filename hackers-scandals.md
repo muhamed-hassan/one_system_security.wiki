@@ -64,6 +64,8 @@ What is the benefit of destruction-shit 💩 which is done via those fagots AKA 
 
 * [Ninja 18](https://www.youtube.com/@theinfosecacademy)
 
+* [Ninja 19](https://www.youtube.com/playlist?list=PLQbQOmlGYH3v-sWOSqUffLg3_8OkclKe_)
+
 ### [Video 0](https://youtu.be/7yOaeDVQn1g)
 
 ### [Video 1](https://www.youtube.com/watch?v=TVnx5--j8vk)
