@@ -14,6 +14,7 @@
     - enrolling in certain subjects during a certain semester, 
     - ... etc
 * Business activities tables can be added to the current [`mysql-schema`](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db) as well. Just rename the `schema-name` to simulate a business real world case
+* Remove the `security-layer` over RESTful-endpoints that are responsible of integration with other systems because they're secured by design. They are known ONLY for those other systems during asynchronous-integration utilizing **scheduled-jobs**.
 
 ***
 
