@@ -102,13 +102,9 @@ What is the benefit of destruction-shit 💩 which is done via those fagots AKA 
 
 ![shutterstock_505066678](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/3ad0a2b3-b4a1-4c69-854b-2d7082743064)
 
-![150925125209-homer-simpson-narcolepsy-season-three-mss-orig-00005828](https://user-images.githubusercontent.com/17825804/223160962-8eb84c37-eeac-483e-b8ec-f3b1488f7393.jpg)
-
 ![budget-2022](https://user-images.githubusercontent.com/17825804/223161022-77c8359d-3e52-4d2d-ad80-4653ee5242ea.png)
 
 ![How-Criminals-are-Using-AI-to-Social-Engineer-Your-Users](https://user-images.githubusercontent.com/17825804/223161067-bba506a8-5a77-4f38-8f82-ab031c0ebb55.jpg)
-
-![minions-rise-of-gru](https://user-images.githubusercontent.com/17825804/223161113-c2d2bfeb-8191-4f8c-b669-6cbe2ec14c32.png)
 
 ![hsgRkCsVURdKErxaYcjzQK](https://user-images.githubusercontent.com/17825804/223161152-ef8077bc-6959-4b01-99dc-ea7594a43efa.jpg)
 
