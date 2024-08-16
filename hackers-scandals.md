@@ -8,6 +8,10 @@ After bankruptcy if they had money, they might move to [AMAZING-AI](https://gith
 
 ![giphy (1)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/28515278-e581-49e9-9b42-6ccbf0974cb8)
 
+![333875972-11b6f3f5-8ca9-46ca-9416-2155b585f6e2](https://github.com/user-attachments/assets/744bda04-b782-40b0-a33b-21d5cb6dc250)
+
+![333875979-caab4be2-af80-4d00-992d-f3c59edc37c0](https://github.com/user-attachments/assets/d1466f44-c3c9-4ecc-8d0c-8f75a8b50220)
+
 ![bVQORu6](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/ed54a5d2-637a-457d-bb6a-5506bf0682ad)
 
 ![noraj-kali-linux-backtrack-the-rebirth-v1-1-by-zeroxproject-d6xvnvw](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/82ea3e59-174d-4c3d-b5af-30c48a19680a)
