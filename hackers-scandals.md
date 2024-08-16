@@ -14,6 +14,10 @@ After bankruptcy if they had money, they might move to [AMAZING-AI](https://gith
 
 ![cyber-security_page-0001](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/675c74b7-56d2-437f-9d3d-77dce50c4081)
 
+![Blackhat Strategies and Techniques-roadmap](https://github.com/user-attachments/assets/64853efb-eaad-4384-9376-12bae75afacc)
+
+![Expert Grey hat hacker in All Fields of Hacking and Programming-roadmap](https://github.com/user-attachments/assets/32356b1e-d722-40bc-a074-05356bb3ac98)
+
 ***
 
 # The origin of those [fagots](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) is [jiggling 🤡 🙀 with devils 😈](https://www.youtube.com/watch?v=63zSjR_nhNI) besides living in a fantasy world.
