@@ -1,3 +1,8 @@
+![anonymous](https://github.com/user-attachments/assets/00092776-eea8-4114-b3aa-53b7a0fd89c5)
+
+***
+***
+
 [**`Top 10 Hacker Movies`**](https://youtu.be/fDjNmXxheio)
 
 After bankruptcy if they had money, they might move to [AMAZING-AI](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world).
