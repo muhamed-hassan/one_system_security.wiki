@@ -4,8 +4,7 @@
 
 ### Design Notes for real world need:
 
-* MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS distro`]
-(https://en.wikipedia.org/wiki/Ubuntu)
+* MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS distro`](https://en.wikipedia.org/wiki/Ubuntu)
 
 * A system made specifically for registering users per country, so they can access other systems inside it.
   - Use this system later for authentication purposes AKA getting the JWT token that is connected to certain users, then renew later upon need.
@@ -23,7 +22,7 @@
 
 ### Example:
 
-* [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API): => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
+* [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API) => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
    - `username` shall be generated based on `name` to be unique which will be used later during login
      - Example: (namePart)(\_namePart)*
        - Where `namePart` can be firstName, secondName and so on ...
