@@ -22,15 +22,17 @@
 
 ### Example:
 
-* [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API) => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
-   - `username` shall be generated based on `name` to be unique which will be used later during login
-     - Example: (namePart)(\_namePart)*
-       - Where `namePart` can be firstName, secondName and so on ...
-       - Generated `username` example from "[Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)" => **nikola_tesla** and in case of name duplication the generated username will be **nikola_tesla1** and so  on ...
+* User management system:
+  - [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API) => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
+    - `username` shall be generated based on `name` to be unique which will be used later during login
+      - Example: (namePart)(\_namePart)*
+        - Where `namePart` can be firstName, secondName and so on ...
+        - Generated `username` example from "[Nikola Tesla](https://en.wikipedia.org/wiki/Nikola_Tesla)" => **nikola_tesla** and in case of name duplication the generated username will be **nikola_tesla1** and so  on ...
     - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
-   - unsecured [out of scope]
-   - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
-* [Authentication component](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authentication%E2%80%90component): is added to control the login process in a central location.
+    - unsecured [out of scope]
+    - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
+  - [Authentication component](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authentication%E2%80%90component): is added to control the login process in a central location.
+
 * Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken from the authentication-component:
   - [business-component-1](https://github.com/muhamed-hassan/one_system_security_poc/wiki/business%E2%80%90component%E2%80%901)
   - [business-component-2](https://github.com/muhamed-hassan/one_system_security_poc/wiki/business%E2%80%90component%E2%80%902)
