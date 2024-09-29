@@ -9,7 +9,7 @@ After bankruptcy if they had money, they might move to [AMAZING-AI](https://gith
 
 ***
 
-# How the fuck a cybersecurity firm can protect a fucken business from future potential threats while it has employees with fake certificates who can not do their shit 💩 properly ??? If they studied computer-science properly and know what is a system and how it can be secured and why we do such thing ???!
+# How the fuck a cybersecurity firm can protect a fucken business from future potential threats while it has employees with fake certificates who can not do their shit 💩 properly ??? - Why they do not study computer-science properly and know what is a system and how it can be secured and why we do such thing ???!
 
 ![giphy](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/525c7fa6-fb15-46c5-bfd1-18ff634ec8cd) 
 
