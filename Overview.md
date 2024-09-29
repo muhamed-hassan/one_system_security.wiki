@@ -4,23 +4,26 @@
 
 ### Design Notes for real world need:
 
-* Choose a [relational-db](https://en.wikipedia.org/wiki/Relational_database) for that purpose like [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
-* MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS distro`](https://en.wikipedia.org/wiki/Ubuntu)
-* 2 sub-networks contains 2 systems per each as below:
-  - An **internal system** (like users registration system inside a university) using other technologies to fit that purpose and pick that stuff from the technologies taught inside the universities for handling **`estimated stable load`** as [`Microsoft technologies`](https://en.wikipedia.org/wiki/Microsoft):
-    - [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) over [.Net](https://en.wikipedia.org/wiki/.NET) inside lovely [`Windows Server`](https://en.wikipedia.org/wiki/Windows_Server) boxes using [virtualization](https://en.wikipedia.org/wiki/Virtualization) model ONLY with [VMs](https://en.wikipedia.org/wiki/Virtual_machine) and awesome 😍 [SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) to manage internal work of employees, so it is good for internal systems. Same logic goes here which turns manual-information-systems into automated-information-systems. Then there is an integration (Think about [Euclidean geometry](https://en.wikipedia.org/wiki/Geometry#Euclidean_geometry) for a bit) between them and the other system which externalize the internal services to the final end users we shall use a [shared-db technique](https://www.enterpriseintegrationpatterns.com/patterns/messaging/SharedDataBaseIntegration.html) using [MySQL Server](https://en.wikipedia.org/wiki/MySQL) to store the users like students data. Just think about multiple [cooperated networks](https://en.wikipedia.org/wiki/Computer_network) for a sec
-  - **Another system** using [`Sun technologies`](https://en.wikipedia.org/wiki/Sun_Microsystems) which are designed for **`high fluctuated loads over the time`** which is responsible of the authentication/authorization flow on the same DB instance and externalizing the services to the end users like: 
+* MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS distro`]
+(https://en.wikipedia.org/wiki/Ubuntu)
+
+* A system made specifically for registering users per country, so they can access other systems inside it.
+  - Use this system later for authentication purposes AKA getting the JWT token that is connected to certain users, then renew later upon need.
+
+* **A system with life service for an organization of certain type as university** which is responsible of the authorization flow and externalizing the services to the end users like: 
     - checking the results of exams, 
     - enrolling in certain subjects during a certain semester, 
     - ... etc
+
 * Business activities tables can be added to the current [`mysql-schema`](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db) as well. Just rename the `schema-name` to simulate a business real world case
+
 * Remove the `security-layer` over RESTful-endpoints that are responsible of integration with other systems because they're secured by design. They are known ONLY for those other systems during asynchronous-integration utilizing **scheduled-jobs**.
 
 ***
 
 ### Example:
 
-* [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API): It's used here to write properly over this DB instance for integration purposes as mentioned before
+* [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API): => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
    - `username` shall be generated based on `name` to be unique which will be used later during login
      - Example: (namePart)(\_namePart)*
        - Where `namePart` can be firstName, secondName and so on ...
