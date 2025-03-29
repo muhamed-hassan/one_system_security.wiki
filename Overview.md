@@ -2,7 +2,7 @@
 
 ***
 
-### Design Notes for real world need:
+# Design Notes for real world need:
 
 * MySQL-DB is installed inside a [VM](https://en.wikipedia.org/wiki/Virtual_machine) packed by [`Ubuntu Server LTS distro`](https://en.wikipedia.org/wiki/Ubuntu)
 
@@ -20,7 +20,7 @@
 
 ***
 
-### Example:
+# Example:
 
 * User management system:
   - [Users Administration API](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Users-Administration-API) => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
@@ -41,7 +41,7 @@
 
 ***
 
-### Planned Logic:
+# Planned Logic:
 
 * authentication flow: 
   - username/password using [login-form [Frontend (WEB | MOBILE)]](https://github.com/muhamed-hassan/one_system_security_poc/wiki#imagined-login-form-to-do-the-authentication) to get the [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token)
@@ -60,7 +60,7 @@
 ***
 ***
 
-### Example: University system
+# Example of a university system
 
 1 network with n sub-networks planned via `network engineers` during the [design phase](https://en.wikipedia.org/wiki/Systems_development_life_cycle#Design) using the help of [`Internal IT Unit`](https://github.com/muhamed-hassan/internal-it-unit).
 
