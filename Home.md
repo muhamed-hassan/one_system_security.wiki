@@ -1,31 +1,6 @@
-# Used theories from universities worldwide regardless of suggested references:
-
-* [Operating Systems](https://en.wikipedia.org/wiki/Operating_system)
-
-* [Information Security](https://en.wikipedia.org/wiki/Information_security)
-
-* [Computer Networks](https://en.wikipedia.org/wiki/Computer_network)
-
-***
-
 # Prerequisite:
+
 [CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
-
-***
-
-# References:
-
-* [Operating Systems](https://drive.google.com/file/d/18heOvlm8cVY0QyBEaQGLMS0Kk8saQy1L/view?usp=share_link)
-
-* [Information Security](https://en.wikibooks.org/wiki/Information_Security_in_Education/Print_version)
-
-* [Computer Networking, A Top-Down Approach](https://github.com/muhamed-hassan/internal-it-unit/files/10742099/Kurose.J.Ross.K.-.Computer.Networking.A.Top-Down.Approach.8th.Edition.-.2021.pdf)
-
-* [Computer, Network, Software, and Hardware Engineering with Applications](https://github.com/muhamed-hassan/internal-it-unit/files/10742115/Schneidewind.N.F.-.Computer.Network.Software.and.Hardware.Engineering.with.Applications.-.2012.pdf)
-
-* [Computer Networks, Global](https://github.com/muhamed-hassan/internal-it-unit/files/10742128/Tanenbaum.A.S.Feamster.N.Wetherall.D.J.-.Computer.Networks.Global.6th.Edition.-.2021.pdf)
-
-* [Computer Networks. A Systems Approach](https://drive.google.com/file/d/11BbFeByRccy3l2e-TXDZY85CFhUhAKGz/view?usp=share_link)
 
 ***
 
