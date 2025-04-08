@@ -18,7 +18,7 @@
     - `mvn clean package`
     - `java -jar users_administration_api-1.0.jar`
 
-* business components that represents a single business activity per one upon applying automation from a manual-system which interacts with the frontend channels have below common configuration:
+* Business components that represents a single business activity per one upon applying automation from a manual-system which interacts with the frontend channels have below common configuration:
   - Connection configuration:
     - ![image](https://user-images.githubusercontent.com/17825804/231869885-c3a878ae-dcc0-4a06-bc2f-85d9b4110e3d.png)
   - [business-component-1](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-1/src/main/resources/application.properties)
