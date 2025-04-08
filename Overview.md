@@ -53,7 +53,7 @@
 
 * for moderate user experience, [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token) expiration is set to 1 day:
   - Used formula: 
-    - 24 hours * 60 minutes * 60 seconds * 1,000 milli-seconds = 86,400,000 ms (ms refers to [milli](https://en.wikipedia.org/wiki/Milli-)-seconds)
+    - 1 day = 24 hours * 60 minutes * 60 seconds * 1,000 milli-seconds = 86,400,000 ms (ms refers to [milli](https://en.wikipedia.org/wiki/Milli-)-seconds)
   - after that the user has to do a login again as redirect to login ui-screen if the user tried to access a ui-screen or backend-rest-endpoint to get a new [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token)
 
 ***
