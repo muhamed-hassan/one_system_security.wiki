@@ -9,7 +9,7 @@
 * [Authentication component](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/authentication-component) for login purposes.
   - **Run from the command prompt:** 
     - `mvn clean package`
-    - `java -jar users_administration_api-1.0.jar`
+    - `java -jar authentication-component-1.0.jar`
 
 * [Users administration api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api) for user's administration stuff like registration ... etc => [part of the internal system - for demo purposes it's made in Java]:
   - [Connection configuration](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/resources/application.properties):
