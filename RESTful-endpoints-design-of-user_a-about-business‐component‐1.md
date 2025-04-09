@@ -17,7 +17,7 @@ After valid login using [authentication-component](https://github.com/muhamed-ha
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"body": "hello world sec"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Content-Type: application/json" --request POST http://localhost:8080/business-component-1/resources
+curl --verbose --data '{"body": "hello world sec"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Content-Type: application/json" --request POST http://localhost:8082/business-component-1/resources
 ```
 
 > **Endpoint response example:**
@@ -61,7 +61,7 @@ yOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3g
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Accept: application/json" --request GET http://localhost:8080/business-component-1/resources
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Accept: application/json" --request GET http://localhost:8082/business-component-1/resources
 ```
 
 > **Endpoint response example:**
@@ -106,7 +106,7 @@ yOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3g
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Accept: application/json" --request GET http://localhost:8080/business-component-1/resources/forced-exception
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Accept: application/json" --request GET http://localhost:8082/business-component-1/resources/forced-exception
 ```
 
 > **Endpoint response example:**
