@@ -14,14 +14,14 @@ After valid login using [authentication-component](https://github.com/muhamed-ha
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --request DELETE http://localhost:8080/business-component-1/resources
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --request DELETE http://localhost:8082/business-component-1/resources
 ```
 
 > **Endpoint response example:**
 
 ```
 > DELETE /business-component-1/resources HTTP/1.1
-> Host: localhost:8080
+> Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Accept: */*
 > Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA
@@ -57,14 +57,14 @@ bdQ80wD1IaNP6MKNiBRN745w
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"body": "hello"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --header "Content-Type: application/json" --request PUT http://localhost:8080/business-component-1/resources
+curl --verbose --data '{"body": "hello"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --header "Content-Type: application/json" --request PUT http://localhost:8082/business-component-1/resources
 ```
 
 > **Endpoint response example:**
 
 ```
 > PUT /business-component-1/resources HTTP/1.1
-> Host: localhost:8080
+> Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Accept: */*
 > Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA
