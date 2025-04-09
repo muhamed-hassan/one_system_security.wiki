@@ -29,7 +29,7 @@
 
 ***
 
-# Those components shall be live on those ports:
+# Those components shall be live on those ports on the same machine to avoid port conflict:
 
 * Authentication component [8081]
 * Users administration api [8080]
