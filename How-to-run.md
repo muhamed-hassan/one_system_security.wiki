@@ -29,4 +29,13 @@
 
 ***
 
+# Those components shall be live on those ports:
+
+* Authentication component [8081]
+* Users administration api [8080]
+* Business component 1 [8082]
+* Business component 2 [8083]
+
+***
+
 To get more visibility, you can use this awesome 😍 command_line-tool [`CURL`](https://curl.se/docs/manpage.html)
