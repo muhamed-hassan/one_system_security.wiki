@@ -24,7 +24,7 @@ curl --verbose --data '{"body": "hello world sec"}' --header "Authorization: Bea
 
 ```
 > POST /business-component-1/resources HTTP/1.1
-> Host: localhost:8080
+> Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Accept: */*
 > Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzA
@@ -68,7 +68,7 @@ curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxM
 
 ```
 > GET /business-component-1/resources HTTP/1.1
-> Host: localhost:8080
+> Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzA
 yOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe
@@ -113,7 +113,7 @@ curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxM
 
 ```
 > GET /business-component-1/resources/forced-exception HTTP/1.1
-> Host: localhost:8080
+> Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzA
 yOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe
