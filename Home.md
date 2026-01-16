@@ -1,12 +1,6 @@
-# Prerequisite:
-
-[CRUD operations example using a RESTful Web Service](https://github.com/muhamed-hassan/customer-service-api)
-
-***
-
 # [Proof](https://en.wikipedia.org/wiki/Mathematical_proof):-
 
-### Securing frontend channels ([Web](https://en.wikipedia.org/wiki/Front-end_web_development) | [Mobile](https://en.wikipedia.org/wiki/Mobile_app_development)) of the system using Authentication/Authorization mechanisms: [**`Hint`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#adopted-architecture-overview)
+## Securing frontend channels ([Web](https://en.wikipedia.org/wiki/Front-end_web_development) | [Mobile](https://en.wikipedia.org/wiki/Mobile_app_development)) of the system using Authentication/Authorization mechanisms: [**`Hint`**](https://github.com/muhamed-hassan/specialized-software-development-company-java-backend/wiki#adopted-architecture-overview)
 
 * [Authentication](https://en.wikipedia.org/wiki/Authentication) happens once username/password are sent on the 1st time of interaction with the backend, then it receives a [JWT token](https://en.wikipedia.org/wiki/JSON_Web_Token) along with HTTP-Response.
   - [JWT token](https://en.wikipedia.org/wiki/JSON_Web_Token): has expiration time to drop the user's session based on an acceptable experience from his/her end and shall be determined via the UI/UX Designer during the planning phase which will be used later along with subsequent requests 
