@@ -8,15 +8,21 @@
 
 * [Authentication component](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/authentication-component) for login purposes.
   - **Run from the command prompt:** 
-    - `mvn clean package`
-    - `java -jar authentication-component-1.0.jar`
+    - ```
+      cd authentication-component
+      mvn clean package
+      java -jar target\authentication-component-1.0.jar
+      ```
 
 * [Users administration api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api) for user's administration stuff like registration ... etc => [part of the internal system - for demo purposes it's made in Java]:
   - [Connection configuration](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/resources/application.properties):
     - ![image](https://user-images.githubusercontent.com/17825804/231869916-6f60da5b-9f31-408c-9995-b5265107fd9f.png)
   - **Run from the command prompt:** 
-    - `mvn clean package`
-    - `java -jar users_administration_api-1.0.jar`
+    - ```
+      cd users_administration_api
+      mvn clean package
+      java -jar target\users_administration_api-1.0.jar
+      ```
 
 * Business components represent business activities upon applying automation from a manual-system which interact with the frontend channels have the below common configuration:
   - Connection configuration:
@@ -24,8 +30,11 @@
   - [business-component-1](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-1/src/main/resources/application.properties)
   - [business-component-2](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-2/src/main/resources/application.properties)
   - **Run from the command prompt:** 
-    - `mvn clean package`
-    - `java -jar users_administration_api-1.0.jar`
+    - ```
+      cd business-component-<N>
+      mvn clean package
+      java -jar target\business-component-<N>-1.0.jar
+      ```
 
 ***
 
