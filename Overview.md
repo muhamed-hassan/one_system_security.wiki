@@ -31,13 +31,14 @@
     - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
     - unsecured [out of scope]
     - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
-  - [Authentication component](https://github.com/muhamed-hassan/one_system_security/wiki/authentication%E2%80%90component): is added to control the login process in a central location.
+  - `Authentication component`: 
+    - is added to control the login process from a central location.
 
 * Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken from the authentication-component:
-  - [business-component-1](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%901)
-  - [business-component-2](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%902)
+  - `business-component-1`
+  - `business-component-2`
   - ..
-  - business-component-N
+  - `business-component-N`
 
 ***
 
