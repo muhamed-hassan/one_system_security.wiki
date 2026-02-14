@@ -1,6 +1,6 @@
 # Use case diagram (user-a):
 
-![Use Case Diagram - user_a - business-component-1](https://github.com/user-attachments/assets/bcb040ae-ea19-4b03-978c-32c80c4cb388)
+![Use Case Diagram - user_a - business-component-1](https://github.com/user-attachments/assets/6688b6b0-7f1c-4262-b901-52dd3bbfd976)
 
 Check corresponding RESTful endpoints design from [**`HERE`**](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-endpoints-design-of-user_a-about-business%E2%80%90component%E2%80%901)
 
