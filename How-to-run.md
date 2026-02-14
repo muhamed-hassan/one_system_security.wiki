@@ -4,32 +4,45 @@
 
 # Instructions:
 
-* Run DB using [`those configs`](https://github.com/muhamed-hassan/one_system_security_poc/wiki/ERD)
+* Start MySQL server dbms
+  - execute `db\schema.sql` and `db\init-data.sql` once
 
-* [Authentication component](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/authentication-component) for login purposes.
-  - **Run from the command prompt:** 
+* `Authentication component` for login purposes.
+  - Run from the command prompt:
     - ```
       cd authentication-component
       mvn clean package
       java -jar target\authentication-component-1.0.jar
       ```
 
-* [Users administration api](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/users_administration_api) for user's administration stuff like registration ... etc => [part of the internal system - for demo purposes it's made in Java]:
-  - [Connection configuration](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/resources/application.properties):
-    - ![image](https://user-images.githubusercontent.com/17825804/231869916-6f60da5b-9f31-408c-9995-b5265107fd9f.png)
-  - **Run from the command prompt:** 
+* `Users administration component` for registering citizens over a country:
+  - DB connection configuration:
+    - ```
+      spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+      spring.datasource.driverClassName=com.mysql.jdbc.Driver
+      spring.datasource.url=jdbc:mysql://localhost:3306/system_security
+      spring.datasource.username=root
+      spring.datasource.password=root
+      ```
+  - Run from the command prompt: 
     - ```
       cd users_administration_api
       mvn clean package
       java -jar target\users_administration_api-1.0.jar
       ```
 
-* Business components represent business activities upon applying automation from a manual-system which interact with the frontend channels have the below common configuration:
-  - Connection configuration:
-    - ![image](https://user-images.githubusercontent.com/17825804/231869885-c3a878ae-dcc0-4a06-bc2f-85d9b4110e3d.png)
-  - [business-component-1](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-1/src/main/resources/application.properties)
-  - [business-component-2](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-2/src/main/resources/application.properties)
-  - **Run from the command prompt:** 
+* Business components represent business activities upon applying automation from a manual-system which interact with the frontend channels that have the below common configuration:
+  - DB connection configuration:
+    - ```
+      spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+      spring.datasource.driverClassName=com.mysql.jdbc.Driver
+      spring.datasource.url=jdbc:mysql://localhost:3306/system_security
+      spring.datasource.username=root
+      spring.datasource.password=root
+      ```
+  - `business-component-1`
+  - `business-component-2`
+  - Run from the command prompt:
     - ```
       cd business-component-<N>
       mvn clean package
@@ -41,7 +54,7 @@
 # Those components shall be live on those ports on the same machine to avoid port conflict:
 
 * Authentication component [8081]
-* Users administration api [8080]
+* Users administration component [8080]
 * Business component 1 [8082]
 * Business component 2 [8083]
 
