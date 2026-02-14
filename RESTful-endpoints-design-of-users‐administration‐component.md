@@ -2,7 +2,7 @@
 - **POST** `/users`
 - **Request:**
   - Body: `{name: text, password: text, mobile: text, email: text, systemActorId: unsigned int32}`
-    - Constraints `UserValidator::validateNewUserModel(newUserModel: NewUserModel)`:
+    - Constraints `UserValidator::validateNewUserModel(newUserModel: NewUserModel)`
       - `name` 
         - is required
         - name contains invalid characters and shall contain letters only with maximum of 100 => Pattern `[a-zA-Z\\ ]{5,100}`
