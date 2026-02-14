@@ -11,7 +11,7 @@
         - should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
       - `mobile` 
         - is required
-        - mobile contains invalid characters and shall be in this form 01123456789 => Pattern `(01)[0-9]{9}`
+        - mobile contains invalid characters and shall be in this form 07123456789 => Pattern `(07)[0-9]{9}`
       - `email` 
         - is required
         - email format is invalid => Pattern `[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+`
@@ -26,7 +26,7 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"name": "user zzz", "password": "1234ZZqw", "mobile": "01123455999", "email": "user_zzz@university.com", "systemActorId": "1"}' --header "Content-Type: application/json" --request POST http://localhost:8080/users
+curl --verbose --data '{"name": "user zzz", "password": "1234ZZqw", "mobile": "07700900622", "email": "user_zzz@university.com", "systemActorId": "1"}' --header "Content-Type: application/json" --request POST http://localhost:8080/users
 ```
 
 > **Endpoint response example:**
