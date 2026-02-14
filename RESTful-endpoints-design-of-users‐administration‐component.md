@@ -1,16 +1,14 @@
-### [`UserController.register()`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/interfaces/rest/controllers/UserController.java)
-
 - **Controller:** `UserController`
-- **POST** `/v1/users`
+- **POST** `/users`
 - **Request:**
-  - Body: `{systemActorId: unsigned int32, password: text, name: text, mobile: text, email: text}`
-    - [Constraints](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/users_administration_api/src/main/java/com/poc/interfaces/rest/controllers/Validator.java) `Validator::validate(newUser: NewUser)`:
-      - `password` 
-        - is required 
-        - should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
+  - Body: `{name: text, password: text, mobile: text, email: text, systemActorId: unsigned int32}`
+    - Constraints `UserValidator::validateNewUserModel(newUserModel: NewUserModel)`:
       - `name` 
         - is required
         - name contains invalid characters and shall contain letters only with maximum of 100 => Pattern `[a-zA-Z\\ ]{5,100}`
+      - `password` 
+        - is required 
+        - should be a mixture of at least 8 characters made of lower/upper case letters and digits => Pattern `[a-zA-Z0-9]{8,}`
       - `mobile` 
         - is required
         - mobile contains invalid characters and shall be in this form 01123456789 => Pattern `(01)[0-9]{9}`
@@ -28,13 +26,13 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"systemActorId": "1", "password": "1234ZZqw", "name": "user zzz", "mobile": "01123455999", "email": "user_zzz@university.com"}' --header "Content-Type: application/json" --request POST http://localhost:8080/v1/users
+curl --verbose --data '{"name": "user zzz", "password": "1234ZZqw", "mobile": "01123455999", "email": "user_zzz@university.com", "systemActorId": "1"}' --header "Content-Type: application/json" --request POST http://localhost:8080/users
 ```
 
 > **Endpoint response example:**
 
 ```
-> POST /v1/users HTTP/1.1
+> POST /users HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: */*
