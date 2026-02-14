@@ -1,15 +1,15 @@
-After valid login using [authentication-component](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authentication%E2%80%90component), you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+After valid login using `authentication-component`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
 
 ***
 ***
 
 ### Try DELETE http-verb:
 
-- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-2/src/main/java/com/poc/web/controllers/SampleController.java)
+- **Controller:** `SampleController`
 - **DELETE** `/business-component-2/resources`
 - **Request:**
 - **Response:** 
-  - HttpStatus: 502
+  - HttpStatus: 204
 
 > **Endpoint request example:** 
 
@@ -29,7 +29,7 @@ curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxM
 bdQ80wD1IaNP6MKNiBRN745w
 >
 
-< HTTP/1.1 502 Bad Gateway
+< HTTP/1.1 204 No Content
 < Server: Apache-Coyote/1.1
 < X-Content-Type-Options: nosniff
 < X-XSS-Protection: 1; mode=block
