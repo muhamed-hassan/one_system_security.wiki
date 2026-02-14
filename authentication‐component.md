@@ -6,7 +6,7 @@ username_y/1234AAaa => Type 2 => `user_b`
 
 ***
 
-![Use Case Diagram - authentication-component](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/562d3c2c-2719-44f8-83b9-cb1d8b3a3a2f)
+![Use Case Diagram - authentication-component](https://github.com/user-attachments/assets/921bedc7-7a9f-40a4-91a3-226269969809)
 
 The user do login to get the **jwtToken** after `successful authentication` for further interactions with business components of the system.
 
