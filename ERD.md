@@ -1,10 +1,10 @@
 # ERD:
 
-![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/docs/ERD%20-%201%20System%20Boundary%20(Authentication%20-%20Authorization).png)
+![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/user-attachments/assets/0fb8607c-9705-4cd4-b21e-9052b784afb7)
 
-### Implementation details can be found [here](https://github.com/muhamed-hassan/one_system_security_poc/tree/master/db)
-* Create [`schema`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/db/schema.sql) [DB Skeleton] and initialize it. 
-  - Fill the Skeleton with `DDLs` and some `DMLs`
+* Fill the db-skeleton with `db\schema.sql` 
+
+* Initialize the data with `db\init-data.sql`
 
 ***
 
