@@ -6,7 +6,11 @@ username_y/1234AAaa => Type 2 => `user_b`
 
 ***
 
+# Use case diagram:
+
 ![Use Case Diagram - authentication-component](https://github.com/user-attachments/assets/921bedc7-7a9f-40a4-91a3-226269969809)
+
+***
 
 The user do login to get the **jwtToken** after `successful authentication` for further interactions with business components of the system.
 
