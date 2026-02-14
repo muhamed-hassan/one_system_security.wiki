@@ -1,11 +1,11 @@
-After valid login using [authentication-component](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authentication%E2%80%90component), you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+After valid login using `authentication-component`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
 
 ***
 ***
 
 ### Try DELETE http-verb:
 
-- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-1/src/main/java/com/poc/web/controllers/SampleController.java)
+- **Controller:** `SampleController`
 - **DELETE** `/business-component-1/resources`
 - **Request:**
 - **Response:** 
@@ -45,7 +45,7 @@ bdQ80wD1IaNP6MKNiBRN745w
 
 ### Try PUT http-verb:
 
-- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-1/src/main/java/com/poc/web/controllers/SampleController.java)
+- **Controller:** `SampleController`
 - **PUT** `/business-component-1/resources`
 - **Request:**
   - Body: `{body: text}`
