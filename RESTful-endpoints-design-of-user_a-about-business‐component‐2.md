@@ -1,11 +1,11 @@
-After valid login using [authentication-component](https://github.com/muhamed-hassan/one_system_security_poc/wiki/authentication%E2%80%90component), you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+After valid login using `authentication-component`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
 
 ***
 ***
 
 ### Get list of messages: 
 
-- **Controller:** [`SampleController`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/business-component-2/src/main/java/com/poc/web/controllers/SampleController.java)
+- **Controller:** `SampleController`
 - **GET** `/business-component-2/resources`
 - **Request:**
   - Headers:
