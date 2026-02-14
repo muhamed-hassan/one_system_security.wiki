@@ -7,14 +7,6 @@
 * Start MySQL server dbms
   - execute `db\schema.sql` and `db\init-data.sql` once
 
-* `Authentication component` for login purposes.
-  - Run from the command prompt:
-    - ```
-      cd authentication-component
-      mvn clean package
-      java -jar target\authentication-component-1.0.jar
-      ```
-
 * `Users administration component` for registering citizens over a country:
   - DB connection configuration:
     - ```
@@ -29,6 +21,14 @@
       cd users_administration_api
       mvn clean package
       java -jar target\users_administration_api-1.0.jar
+      ```
+
+* `Authentication component` for login purposes.
+  - Run from the command prompt:
+    - ```
+      cd authentication-component
+      mvn clean package
+      java -jar target\authentication-component-1.0.jar
       ```
 
 * Business components represent business activities upon applying automation from a manual-system which interact with the frontend channels that have the below common configuration:
