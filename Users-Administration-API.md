@@ -1,6 +1,8 @@
 ![Use Case Diagram - Users-Administration-API](https://user-images.githubusercontent.com/17825804/232245969-08d5d069-89a4-413f-adde-486c49212b99.png)
 
-### [`RESTful endpoints design`](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-Endpoints-design-of-Users-Administration-API)
+***
+
+[RESTful endpoints design of users‐administration‐component](https://github.com/muhamed-hassan/one_system_security/wiki/RESTful-endpoints-design-of-users%E2%80%90administration%E2%80%90component)
 
 ***
 
