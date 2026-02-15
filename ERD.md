@@ -1,10 +1,12 @@
-# ERD:
-
 ![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/user-attachments/assets/0fb8607c-9705-4cd4-b21e-9052b784afb7)
 
-* Fill the db-skeleton with `db\schema.sql` 
+***
 
-* Initialize the data with `db\init-data.sql`
+# SQL scripts are under `db` folder:
+
+* Fill the db-skeleton with `schema.sql` 
+
+* Initialize the data with `init-data.sql`
 
 ***
 
