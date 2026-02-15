@@ -7,9 +7,3 @@
 
 * [Authorization](https://en.wikipedia.org/wiki/Authorization) will be implicitly driven via the embedded allowed action according to the defined user's role in the system
 
-***
-
-# Imagined LOGIN-FORM to do the Authentication:
-
-![vector-web-login-form-template](https://user-images.githubusercontent.com/17825804/213735152-686be112-6052-4991-88b2-bbc7d8e4d659.png)
-
