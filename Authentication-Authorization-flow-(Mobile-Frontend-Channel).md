@@ -1,4 +1,4 @@
-### **`Abstract Example:`**
+# Abstract example:
 
 ![Authentication-Authorization flow (Mobile Frontend Channel)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/5ebdbb57-c88b-477f-a047-5e240b863049)
 
@@ -10,7 +10,7 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-### **`Hint:`** 
+# Hint:
 
 * [JWT-Token](https://en.wikipedia.org/wiki/JSON_Web_Token) is stored in [file-system](https://en.wikipedia.org/wiki/File_system) 
   - Java File Handling tutorials:
