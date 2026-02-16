@@ -7,3 +7,5 @@
 # RESTful endpoints design:
 
 * [Register user endpoint](https://github.com/muhamed-hassan/one_system_security/wiki/Register-user-endpoint)
+
+* [Get system actor models endpoint](https://github.com/muhamed-hassan/one_system_security/wiki/Get-system-actor-models-endpoint)
