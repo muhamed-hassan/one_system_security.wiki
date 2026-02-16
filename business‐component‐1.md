@@ -4,6 +4,12 @@
 
 Check corresponding RESTful endpoints design from [**`HERE`**](https://github.com/muhamed-hassan/one_system_security_poc/wiki/RESTful-endpoints-design-of-user_a-about-business%E2%80%90component%E2%80%901)
 
+# RESTful endpoints design:
+
+* [Post a new message](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%901-(user_a)#post-a-new-message)
+
+* [Get message contains an authenticated username](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%901-(user_a)#get-message-contains-an-authenticated-user-name)
+
 ***
 ***
 
