@@ -7,10 +7,3 @@
 # RESTful endpoints design of users‐administration‐component:
 
 * [Register user endpoint](https://github.com/muhamed-hassan/one_system_security/wiki/Register-user-endpoint)
-
-***
-
-# Imagined REGISTRATION-FORM in action:
-
-![image](https://user-images.githubusercontent.com/17825804/214245852-b513bf0c-ab52-4dc2-86ab-05b5907714c6.png)
-
