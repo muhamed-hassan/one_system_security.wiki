@@ -5,6 +5,8 @@
     - Accept: `application/json`
 - **Response:** 
   - HttpStatus: 200
+- Data Storage READ:
+  - Get a list of system actor models
 
 > **Endpoint request example:** 
 
