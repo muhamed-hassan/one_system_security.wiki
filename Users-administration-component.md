@@ -4,7 +4,9 @@
 
 ***
 
-[RESTful endpoints design of users‐administration‐component](https://github.com/muhamed-hassan/one_system_security/wiki/RESTful-endpoints-design-of-users%E2%80%90administration%E2%80%90component)
+# RESTful endpoints design of users‐administration‐component:
+
+* [Register user endpoint](https://github.com/muhamed-hassan/one_system_security/wiki/Register-user-endpoint)
 
 ***
 
