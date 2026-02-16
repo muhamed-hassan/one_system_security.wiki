@@ -4,6 +4,9 @@
   - Headers:
     - Accept: `application/json`
 - **Response:** 
+  - Body: `[{id: unsigned int32, type: text}, ...]`
+  - Headers:
+    - Content-Type: `application/json`
   - HttpStatus: 200
 - **Data Storage READ**:
   - Get a list of system actor models
