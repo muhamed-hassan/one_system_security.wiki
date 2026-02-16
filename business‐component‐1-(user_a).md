@@ -3,7 +3,7 @@ After valid login using `authentication-component`, you can access multiple endp
 ***
 ***
 
-### Post a new message:
+# Post a new message:
 
 - **Controller:** `SampleController`
 - **POST** `/business-component-1/resources`
@@ -48,7 +48,7 @@ yOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3g
 
 ***
 
-### Get message contains an authenticated user name: 
+# Get message contains an authenticated user name: 
 
 - **Controller:** `SampleController`
 - **GET** `/business-component-1/resources`
