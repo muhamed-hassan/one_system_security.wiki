@@ -14,7 +14,7 @@ username_y/1234AAaa => Type 2 => `user_b`
 
 # RESTful endpoints design:
 
-* [Login endpoint (username/password)](https://github.com/muhamed-hassan/one_system_security/wiki/authenticate-endpoint-design)
+* [Login endpoint (username/password)](https://github.com/muhamed-hassan/one_system_security/wiki/Login-endpoint)
 
 ***
 
