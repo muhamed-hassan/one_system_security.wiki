@@ -1,6 +1,6 @@
 # `user-a` for WEB-view tests:
 
-- **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
+- **Controller:** `JwtAuthenticationFilter`
 - **POST** `/authenticate`
 - **Request:**
   - Body: `{username: text, password: text}`
