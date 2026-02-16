@@ -3,7 +3,7 @@ After valid login using `authentication-component`, you can access multiple endp
 ***
 ***
 
-### Try DELETE http-verb:
+# Try DELETE http-verb:
 
 - **Controller:** `SampleController`
 - **DELETE** `/business-component-1/resources`
@@ -43,7 +43,7 @@ bdQ80wD1IaNP6MKNiBRN745w
 
 ***
 
-### Try PUT http-verb:
+# Try PUT http-verb:
 
 - **Controller:** `SampleController`
 - **PUT** `/business-component-1/resources`
