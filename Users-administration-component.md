@@ -1,6 +1,6 @@
 # Use case diagram:
 
-![Use Case Diagram - users-administration-component](https://github.com/user-attachments/assets/1a311319-c36d-4776-8582-7fd3749554c8)
+![Use Case Diagram - users-administration-component](https://github.com/user-attachments/assets/17b4c8bb-2f90-42e2-ba9b-fb679ce65d59)
 
 ***
 
