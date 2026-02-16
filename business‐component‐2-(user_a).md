@@ -3,7 +3,7 @@ After valid login using `authentication-component`, you can access multiple endp
 ***
 ***
 
-### Get list of messages: 
+# Get list of messages: 
 
 - **Controller:** `SampleController`
 - **GET** `/business-component-2/resources`
