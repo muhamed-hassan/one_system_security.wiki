@@ -4,7 +4,7 @@
 
 Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
-[authentication-component::com.poc.infrastructure.configs.JwtAuthenticationFilter](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
+`authentication-component::JwtAuthenticationFilter`
 
 [Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example-with-Web-Frontend-Channel)
 
