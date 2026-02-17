@@ -13,7 +13,7 @@
     - Content-Type: `application/json`
 - **Response:** 
   - Header: `Authorization: Bearer <JWT-TOKEN>` 
-    - where **<JWT-TOKEN>** will has the accessible UI-screens in a decoded form
+    - where `<JWT-TOKEN>` will has the accessible UI-screens in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
   - Accessible UI-screens => **screen_name_x1,screen_name_x2,screen_name_x3**
@@ -70,7 +70,7 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
     - Content-Type: `application/json`
 - **Response:** 
   - Header: `Authorization: Bearer <JWT-TOKEN>` 
-    - where **<JWT-TOKEN>** will has the accessible UI-screens in a decoded form
+    - where `<JWT-TOKEN>` will has the accessible UI-screens in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
   - Accessible UI-screens => **screen_name_x4,screen_name_x5,screen_name_x6**
