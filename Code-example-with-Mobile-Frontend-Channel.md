@@ -7,6 +7,7 @@ The used form shall remove this segment `Authorization: Bearer ` before usage li
 # Fully qualified names of the used classes:
 --------------------------------------------
 
+java.util.ArrayList,
 java.util.Base64,
 com.fasterxml.jackson.databind.ObjectMapper,
 com.fasterxml.jackson.databind.node.ObjectNode,
@@ -27,7 +28,7 @@ ObjectNode decodedPayloadNode = mapper.readValue(decodedPayload, ObjectNode.clas
 		
 JsonNode decodedRolNode = decodedPayloadNode.get("rol");
 Iterator<JsonNode> iterator = decodedRolNode.elements();
-List<String> accessibleUiScreens = new ArrayList<String>();
+ArrayList<String> accessibleUiScreens = new ArrayList<String>();
 while (iterator.hasNext()) {
      JsonNode currentElement = iterator.next();
      accessibleUiScreens.add(currentElement.asText());
