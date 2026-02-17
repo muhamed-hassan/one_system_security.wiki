@@ -59,7 +59,14 @@ System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
 ***
 ***
 
-**Used library as a maven dependency:**
+# Used library as a maven dependency:
 
-![image](https://user-images.githubusercontent.com/17825804/209640599-911f28ec-e994-4ab5-a3d6-d4f944afb0ac.png)
+```
+<!-- Source: https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind -->
+<dependency>
+    <groupId>com.fasterxml.jackson.core</groupId>
+    <artifactId>jackson-databind</artifactId>
+    <version>2.0.0</version>
+</dependency>
+```
 
