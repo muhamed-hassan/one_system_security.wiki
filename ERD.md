@@ -1,4 +1,4 @@
-![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/user-attachments/assets/bc1c909b-e341-4547-b2c7-ef7ee0d1c1ad)
+![ERD - 1 System Boundary (Authentication - Authorization)](https://github.com/user-attachments/assets/86c89d14-ebb7-4e30-a6bc-b6762d6827bb)
 
 # Notes:
 
