@@ -1,4 +1,4 @@
-# `user-a` for WEB-view tests:
+# `user-a`:
 
 - **Controller:** `JwtAuthenticationFilter`
 - **POST** `/authenticate`
@@ -11,9 +11,9 @@
         - is required 
   - Headers:
     - Content-Type: `application/json`
-    - Device-Type: `WEB`
 - **Response:** 
-  - Header: `Authorization: Bearer <JWT-TOKEN>` where **<JWT-TOKEN>** we will have the accessible UI-screens based on **source-device-type request-header** in a decoded form
+  - Header: `Authorization: Bearer <JWT-TOKEN>` 
+    - where **<JWT-TOKEN>** will has the accessible UI-screens in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
   - Accessible UI-screens => **screen_name_x1,screen_name_x2,screen_name_x3**
@@ -21,7 +21,7 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --header "Content-Type: application/json" --header "Device-Type: WEB" --request POST http://localhost:8081/authenticate
+curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
 ```
 
 > **Endpoint response example:**
@@ -32,7 +32,6 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 > User-Agent: curl/7.83.1
 > Accept: */*
 > Content-Type: application/json
-> Device-Type: WEB
 > Content-Length: 52
 >
 
@@ -56,9 +55,9 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 ***
 ***
 
-# `user-b` for MOBILE-view tests:
+# `user-b`:
 
-- **Controller:** [`JwtAuthenticationFilter`](https://github.com/muhamed-hassan/one_system_security_poc/blob/master/authentication-component/src/main/java/com/poc/infrastructure/configs/JwtAuthenticationFilter.java)
+- **Controller:** `JwtAuthenticationFilter`
 - **POST** `/authenticate`
 - **Request:**
   - Body: `{username: text, password: text}`
@@ -69,9 +68,9 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
         - is required 
   - Headers:
     - Content-Type: `application/json`
-    - Device-Type: `WEB`
 - **Response:** 
-  - Header: `Authorization: Bearer <JWT-TOKEN>` where **<JWT-TOKEN>** we will have the accessible UI-screens based on **source-device-type request-header** in a decoded form
+  - Header: `Authorization: Bearer <JWT-TOKEN>` 
+    - where **<JWT-TOKEN>** will has the accessible UI-screens in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
   - Accessible UI-screens => **screen_name_x4,screen_name_x5,screen_name_x6**
@@ -79,7 +78,7 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --header "Content-Type: application/json" --header "Device-Type: MOBILE" --request POST http://localhost:8081/authenticate
+curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
 ```
 
 > **Endpoint response example:**
@@ -90,7 +89,6 @@ curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --h
 > User-Agent: curl/7.83.1
 > Accept: */*
 > Content-Type: application/json
-> Device-Type: MOBILE
 > Content-Length: 52
 >
 
