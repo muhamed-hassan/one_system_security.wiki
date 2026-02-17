@@ -63,16 +63,3 @@ System.out.println("> jwtTokenExpirationTime => " + jwtTokenExpirationTime);
 
 ![image](https://user-images.githubusercontent.com/17825804/209640599-911f28ec-e994-4ab5-a3d6-d4f944afb0ac.png)
 
-***
-***
-
-### Extras:
-
-This class represents a [**parent client class**](https://github.com/muhamed-hassan/system_integration_poc/blob/master/client_system/src/main/java/poc/integration/clients/BaseClientV2.java) that should be inherited via any class which shall call the backend.
-
-**In action:** `1 parent client class` => `N child client classes`
-
-[Example](https://github.com/muhamed-hassan/system_integration_poc/tree/master/client_system/src/main/java/poc/integration/clients) and note that this one shall add the usage of JWT-Token.
-
-
-
