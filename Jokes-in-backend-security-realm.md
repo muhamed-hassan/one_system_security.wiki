@@ -19,3 +19,12 @@
 ![http-basic-auth-scheme-sequence-flow](https://github.com/user-attachments/assets/ea659801-585f-4b3b-a5c8-4a139c4ada93)
 
 ![image-41](https://github.com/user-attachments/assets/4992a52f-d10a-4bd5-907b-8172e870fbdf)
+
+![5439846c-5dd3-4e1e-b4c6-6b454216a3aa](https://github.com/user-attachments/assets/3e065cc2-80a8-49e7-ba72-12b9ab59d990)
+
+![active_directory_federation_services_adfs](https://github.com/user-attachments/assets/95071795-957f-4c1d-b9b8-f2d9ee3011ef)
+
+![simplified-visual-of-active-directory](https://github.com/user-attachments/assets/6b3d228c-85d1-464c-beb7-4f7240bf43ea)
+
+![usingVault-1](https://github.com/user-attachments/assets/ff219cbf-9328-4045-84d3-0312643f07cb)
+
