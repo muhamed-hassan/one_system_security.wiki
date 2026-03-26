@@ -16,7 +16,7 @@
 
 # SQL scripts are under `db` folder:
 
-* Define the structure of data with `data_definition.sql` 
+* Define the structure of data that will be stored later with `data_definition.sql` 
 
 * Initialize system settings with `initialize_system_settings.sql`
 
