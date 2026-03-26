@@ -11,15 +11,3 @@
 * A user is classified into multiple types (system actor) like user_a and user_b.
 
 * System actor has certain authorization level (granted authority) which means he/she is authorized to interact with certain UI (WEB or MOBILE) screens hence backend REST endpoints (configured via code later).
-
-***
-
-# SQL scripts are under `db` folder:
-
-* Define the structure of data that will be stored later with `data_definition.sql` 
-
-* Initialize system settings with `initialize_system_settings.sql`
-
-***
-
-[Contract](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/core/userdetails/UserDetails.html) of `user` table from [spring-security project](https://en.wikipedia.org/wiki/Spring_Security).
