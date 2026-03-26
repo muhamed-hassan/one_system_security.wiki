@@ -16,9 +16,9 @@
 
 # SQL scripts are under `db` folder:
 
-* Fill the db-skeleton with `schema.sql` 
+* Fill the db-skeleton with `data_definition.sql` 
 
-* Initialize the data with `init-data.sql`
+* Initialize the data with `initialize_system_settings.sql`
 
 ***
 
