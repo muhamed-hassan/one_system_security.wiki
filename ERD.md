@@ -8,7 +8,7 @@
 
 # Relationships hints:
 
-* A user is classified into multiple types (system actor) like user_a and user_b in our example.
+* A user is classified into multiple types (system actor) like user_a and user_b in this example.
 
 * System actor:
   - represents the types of users that will interact with the developed system as student, professor, ..., etc.
