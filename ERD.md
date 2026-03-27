@@ -10,4 +10,6 @@
 
 * A user is classified into multiple types (system actor) like user_a and user_b.
 
-* System actor has certain authorization level (granted authority) which means he/she is authorized to interact with certain UI (WEB or MOBILE) screens hence backend REST endpoints (configured via code later).
+* System actor:
+  - represents the types of users that will interact with the developed system as student, professor, ..., etc.
+  - has certain authorization level (granted authority) which means he/she is authorized to interact with certain UI (WEB or MOBILE) screens hence backend REST endpoints (configured via code later).
