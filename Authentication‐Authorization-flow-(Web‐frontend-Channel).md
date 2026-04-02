@@ -1,19 +1,18 @@
 # Abstract example:
 
-![Authentication-Authorization flow (Web Frontend Channel)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/0326f8bd-8590-44f5-80a6-118e31eadaf8)
+![Authentication-Authorization flow (Web-frontend channel)](https://github.com/user-attachments/assets/1701440e-f004-4c8d-8362-9bec23238626)
 
 Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 `authentication-component::JwtAuthenticationFilter`
 
-[Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example-with-Web-Frontend-Channel)
+[Code example](https://github.com/muhamed-hassan/one_system_security/wiki/Code-example-with-Web-Frontend-Channel)
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 # Hint:
 
 * [JWT-Token](https://en.wikipedia.org/wiki/JSON_Web_Token) is stored in [local-storage](https://en.wikipedia.org/wiki/Web_storage#Local_and_session_storage)
-  - [Local storage tutorial](https://www.w3schools.com/jsref/prop_win_localstorage.asp)
   - For each automated-system, do as below:
     - Write the JWT-Token that is named **`userJwtInfoOfAppName`** in local-storage.
 
