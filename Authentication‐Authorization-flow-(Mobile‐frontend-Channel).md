@@ -13,11 +13,6 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 # Hint:
 
 * [JWT-Token](https://en.wikipedia.org/wiki/JSON_Web_Token) is stored in [file-system](https://en.wikipedia.org/wiki/File_system) 
-  - Java File Handling tutorials:
-    - [Java Files](https://www.w3schools.com/java/java_files.asp)
-    - [Java Create/Write Files](https://www.w3schools.com/java/java_files_create.asp)
-    - [Java Read Files](https://www.w3schools.com/java/java_files_read.asp)
-    - [Java Delete Files](https://www.w3schools.com/java/java_files_delete.asp)
   - For each automated-system, do as below:
     - Write the JWT-Token that is named **`userJwtInfoOfAppName`** under a directory named **`external-apps-jwt-store`** on file-system.
 
