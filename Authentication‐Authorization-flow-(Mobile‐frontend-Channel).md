@@ -1,12 +1,12 @@
 # Abstract example:
 
-![Authentication-Authorization flow (Mobile Frontend Channel)](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/5ebdbb57-c88b-477f-a047-5e240b863049)
+![Authentication-Authorization flow (Mobile-frontend channel)](https://github.com/user-attachments/assets/f99c568a-7555-4da0-a885-e04db605c641)
 
 Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 `authentication-component::JwtAuthenticationFilter`
 
-[Code example](https://github.com/muhamed-hassan/one_system_security_poc/wiki/Code-example-with-Mobile-Frontend-Channel)
+[Code example](https://github.com/muhamed-hassan/one_system_security/wiki/Code-example-with-Mobile-Frontend-Channel)
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
