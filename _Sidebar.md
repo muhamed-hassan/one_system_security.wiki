@@ -8,7 +8,7 @@
 
 * [ERD mapping to schema](https://github.com/muhamed-hassan/one_system_security/wiki/ERD-mapping-to-schema)
 
-* Authentication/Authorization flow:
+* Authentication / Authorization flow:
   - [Web frontend channel](https://github.com/muhamed-hassan/one_system_security/wiki/Authentication-Authorization-flow-(Web-Frontend-Channel))
   - [Mobile frontend channel](https://github.com/muhamed-hassan/one_system_security/wiki/Authentication-Authorization-flow-(Mobile-Frontend-Channel))
 
