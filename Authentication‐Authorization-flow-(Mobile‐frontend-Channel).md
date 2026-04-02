@@ -6,7 +6,7 @@ Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
 `authentication-component::JwtAuthenticationFilter`
 
-[Code example](https://github.com/muhamed-hassan/one_system_security/wiki/Code-example-with-Mobile-Frontend-Channel)
+[Code example](https://github.com/muhamed-hassan/one_system_security/wiki/Code-example-with-mobile%E2%80%90frontend-channel)
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
