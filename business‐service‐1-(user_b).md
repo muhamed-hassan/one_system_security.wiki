@@ -1,4 +1,4 @@
-After valid login using `authentication-component`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+After valid login using `authentication`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
 
 ***
 ***
@@ -6,7 +6,7 @@ After valid login using `authentication-component`, you can access multiple endp
 # Try DELETE http-verb:
 
 - **Controller:** `SampleController`
-- **DELETE** `/business-component-1/resources`
+- **DELETE** `/business-service-1/resources`
 - **Request:**
 - **Response:** 
   - HttpStatus: 204
@@ -14,13 +14,13 @@ After valid login using `authentication-component`, you can access multiple endp
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --request DELETE http://localhost:8082/business-component-1/resources
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --request DELETE http://localhost:8082/business-service-1/resources
 ```
 
 > **Endpoint response example:**
 
 ```
-> DELETE /business-component-1/resources HTTP/1.1
+> DELETE /business-service-1/resources HTTP/1.1
 > Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Accept: */*
@@ -46,7 +46,7 @@ bdQ80wD1IaNP6MKNiBRN745w
 # Try PUT http-verb:
 
 - **Controller:** `SampleController`
-- **PUT** `/business-component-1/resources`
+- **PUT** `/business-service-1/resources`
 - **Request:**
   - Body: `{body: text}`
   - Headers:
@@ -57,13 +57,13 @@ bdQ80wD1IaNP6MKNiBRN745w
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"body": "hello"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --header "Content-Type: application/json" --request PUT http://localhost:8082/business-component-1/resources
+curl --verbose --data '{"body": "hello"}' --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNjk4MzA0MTM4LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.iuCR8Mt2eK81GLTCrB7LcL6eK_OOdkyCUNN7liKJqcU02-IgmGuZk2dAnGQ8jgbdQ80wD1IaNP6MKNiBRN745w" --header "Content-Type: application/json" --request PUT http://localhost:8082/business-service-1/resources
 ```
 
 > **Endpoint response example:**
 
 ```
-> PUT /business-component-1/resources HTTP/1.1
+> PUT /business-service-1/resources HTTP/1.1
 > Host: localhost:8082
 > User-Agent: curl/7.83.1
 > Accept: */*
