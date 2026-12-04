@@ -1,4 +1,4 @@
-# Credentials of registered users via `users_administration_component` to be able to access the secured endpoints:
+# Credentials of registered users via `users_administration` to be able to access the secured endpoints:
 
 username_x/1234AAaa => Type 1 => `user_a`
 
