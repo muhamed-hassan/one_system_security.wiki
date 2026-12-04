@@ -1,4 +1,4 @@
-After valid login using `authentication-component`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+After valid login using `authentication`, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
 
 ***
 ***
@@ -6,7 +6,7 @@ After valid login using `authentication-component`, you can access multiple endp
 # Get list of messages: 
 
 - **Controller:** `SampleController`
-- **GET** `/business-component-2/resources`
+- **GET** `/business-service-2/resources`
 - **Request:**
   - Headers:
     - Accept: `application/json`
@@ -16,13 +16,13 @@ After valid login using `authentication-component`, you can access multiple endp
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Accept: application/json" --request GET http://localhost:8083/business-component-2/resources
+curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzAyOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.YnlhYABGP1CVSHPUfB-A-zw-9YTWkjTAAqX96daeMRvR1hkE75HxQyGZ39OsHe1sPuZ0zlrcqM3ZHdnSQDOGCw" --header "Accept: application/json" --request GET http://localhost:8083/business-service-2/resources
 ```
 
 > **Endpoint response example:**
 
 ```
-> GET /business-component-2/resources HTTP/1.1
+> GET /business-service-2/resources HTTP/1.1
 > Host: localhost:8083
 > User-Agent: curl/7.83.1
 > Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNjk4MzA
@@ -43,7 +43,7 @@ yOTM3LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3g
 < Content-Type: application/json;charset=UTF-8
 < Transfer-Encoding: chunked
 < Date: Wed, 25 Oct 2023 07:05:07 GMT
-< [{"body":"sample text from business-component-2 - xx0"},{"body":"sample text from business-component-2 - xx1"}]
+< [{"body":"sample text from business-service-2 - xx0"},{"body":"sample text from business-service-2 - xx1"}]
 ```
 
 
