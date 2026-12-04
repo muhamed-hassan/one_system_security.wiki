@@ -15,7 +15,7 @@
 * Used components:
   - [Users administration](https://github.com/muhamed-hassan/one_system_security/wiki/Users-administration)
   - [Authentication](https://github.com/muhamed-hassan/one_system_security/wiki/authentication)
-  - [Business service 1](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%901)
+  - [Business service 1](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901)
   - [Business service 2](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%902)
 
 * [How to run](https://github.com/muhamed-hassan/one_system_security/wiki/How-to-run)
