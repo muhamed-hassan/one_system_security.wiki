@@ -7,7 +7,7 @@
 * Start MySQL server dbms
   - execute `db\schema.sql` and `db\initialize_system_settings.sql` once
 
-* `Users administration` for registering citizens over a country:
+* `Users administration` service for registering citizens over a country:
   - DB connection configuration:
     - ```
       spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
@@ -23,7 +23,7 @@
       java -jar target\users_administration-1.0.jar
       ```
 
-* `Authentication` for login purposes.
+* `Authentication` service for login purposes.
   - Run from the command prompt:
     - ```
       cd authentication
