@@ -53,8 +53,8 @@
 
 # Those components shall be live on those ports on the same machine to avoid port conflict:
 
-* Users administration [8080]
-* Authentication [8081]
+* Users administration service [8080]
+* Authentication service [8081]
 * Business service 1 [8082]
 * Business service 2 [8083]
 
