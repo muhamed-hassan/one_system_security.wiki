@@ -4,7 +4,7 @@
 
 # RESTful endpoints design:
 
-* [Get list of messages](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%902-(user_a)#get-list-of-messages)
+* [Get list of messages](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%902-(user_a)#get-list-of-messages)
 
 ***
 
