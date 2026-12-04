@@ -4,9 +4,9 @@
 
 # RESTful endpoints design:
 
-* [Post a new message](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%901-(user_a)#post-a-new-message)
+* [Post a new message](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_a)#post-a-new-message)
 
-* [Get message contains an authenticated username](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90component%E2%80%901-(user_a)#get-message-contains-an-authenticated-user-name)
+* [Get message contains an authenticated username](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_a)#get-message-contains-an-authenticated-username)
 
 ***
 ***
