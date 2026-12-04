@@ -1,6 +1,6 @@
 # Use case diagram (user-a):
 
-![Use Case Diagram - user_a - business-component-2](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/8d031edb-7d39-404a-90fb-c1b04bd7b271)
+![Use Case Diagram - user_a - business-service-2](https://github.com/user-attachments/assets/fdd1577e-6e02-4538-a3c8-ecd98dd07754)
 
 # RESTful endpoints design:
 
@@ -10,7 +10,7 @@
 
 # Use case diagram (user-b):
 
-![Use Case Diagram - user_b - business-component-2](https://github.com/muhamed-hassan/one_system_security_poc/assets/17825804/ebac8586-41b3-429e-89a7-4f24b40fb833)
+![Use Case Diagram - user_b - business-service-2](https://github.com/user-attachments/assets/dad9bf1f-f9a9-408e-927a-ddddf9a158f4)
 
 # RESTful endpoints design:
 
