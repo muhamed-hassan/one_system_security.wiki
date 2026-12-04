@@ -8,7 +8,7 @@ username_y/1234AAaa => Type 2 => `user_b`
 
 # Use case diagram:
 
-![Use Case Diagram - authentication-component](https://github.com/user-attachments/assets/921bedc7-7a9f-40a4-91a3-226269969809)
+![Use Case Diagram - authentication](https://github.com/user-attachments/assets/e7f1f8a0-7aa2-4a16-a3a0-a0b4a6d32124)
 
 ***
 
