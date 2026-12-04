@@ -1,5 +1,5 @@
 - **Controller:** `SystemActorController`
-- **GET** `/system-actor`
+- **GET** `/system-actors`
 - **Request:**
   - Headers:
     - Accept: `application/json`
@@ -14,13 +14,13 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/system-actor
+curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/system-actors
 ```
 
 > **Endpoint response example:**
 
 ```
-> GET /system-actor HTTP/1.1
+> GET /system-actors HTTP/1.1
 > Host: localhost:8080
 > User-Agent: curl/7.83.1
 > Accept: application/json
