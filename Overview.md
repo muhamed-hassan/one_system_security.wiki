@@ -23,7 +23,7 @@
 # Example:
 
 * User management system:
-  - `Users administration component` => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
+  - `users_administration` => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
     - `username` shall be generated based on `name` to be unique which will be used later during login
       - Example: (namePart)(\_namePart)<sup>+</sup>
         - Where `namePart` can be firstName, secondName and so on ...
@@ -31,14 +31,14 @@
     - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
     - unsecured [out of scope]
     - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
-  - `Authentication component`: 
+  - `authentication`: 
     - is added to control the login process from a central location.
 
-* Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken from the authentication-component:
-  - `business-component-1`
-  - `business-component-2`
+* Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken from the authentication:
+  - `business-service-1`
+  - `business-service-2`
   - ..
-  - `business-component-N`
+  - `business-service-N`
 
 ***
 
