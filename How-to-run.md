@@ -5,9 +5,9 @@
 # Instructions:
 
 * Start MySQL server dbms
-  - execute `db\schema.sql` and `db\init-data.sql` once
+  - execute `db\schema.sql` and `db\initialize_system_settings.sql` once
 
-* `Users administration component` for registering citizens over a country:
+* `Users administration` for registering citizens over a country:
   - DB connection configuration:
     - ```
       spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
@@ -18,20 +18,20 @@
       ```
   - Run from the command prompt: 
     - ```
-      cd users_administration_component
+      cd users_administration
       mvn clean package
-      java -jar target\users_administration_component-1.0.jar
+      java -jar target\users_administration-1.0.jar
       ```
 
-* `Authentication component` for login purposes.
+* `Authentication` for login purposes.
   - Run from the command prompt:
     - ```
-      cd authentication-component
+      cd authentication
       mvn clean package
-      java -jar target\authentication-component-1.0.jar
+      java -jar target\authentication-1.0.jar
       ```
 
-* Business components represent business activities upon applying automation from a manual-system which interact with the frontend channels that have the below common configuration:
+* Business services represent business activities upon applying automation from a manual-system which interact with the frontend channels that have the below common configuration:
   - DB connection configuration:
     - ```
       spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
@@ -40,23 +40,23 @@
       spring.datasource.username=root
       spring.datasource.password=root
       ```
-  - `business-component-1`
-  - `business-component-2`
+  - `business-service-1`
+  - `business-service-2`
   - Run from the command prompt:
     - ```
-      cd business-component-<N>
+      cd business-service-<N>
       mvn clean package
-      java -jar target\business-component-<N>-1.0.jar
+      java -jar target\business-service-<N>-1.0.jar
       ```
 
 ***
 
 # Those components shall be live on those ports on the same machine to avoid port conflict:
 
-* Authentication component [8081]
-* Users administration component [8080]
-* Business component 1 [8082]
-* Business component 2 [8083]
+* Users administration [8080]
+* Authentication [8081]
+* Business service 1 [8082]
+* Business service 2 [8083]
 
 ***
 
