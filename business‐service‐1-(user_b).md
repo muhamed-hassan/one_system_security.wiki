@@ -3,7 +3,7 @@ After valid login using `authentication` service, you can access multiple endpoi
 ***
 ***
 
-# Try DELETE http-verb:
+# Try HTTP method of DELETE:
 
 - **Controller:** `SampleController`
 - **DELETE** `/business-service-1/resources`
@@ -43,7 +43,7 @@ bdQ80wD1IaNP6MKNiBRN745w
 
 ***
 
-# Try PUT http-verb:
+# Try HTTP method of PUT:
 
 - **Controller:** `SampleController`
 - **PUT** `/business-service-1/resources`
