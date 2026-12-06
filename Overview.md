@@ -23,7 +23,7 @@
 # Example:
 
 * User management system:
-  - `users_administration` => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
+  - `users-administration` => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
     - `username` shall be generated based on `name` to be unique which will be used later during login
       - Example: (namePart)(\_namePart)<sup>+</sup>
         - Where `namePart` can be firstName, secondName and so on ...
