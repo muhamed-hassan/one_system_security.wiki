@@ -1,4 +1,4 @@
-![ERD mapping to schema](https://github.com/user-attachments/assets/65608d6b-4051-4c0c-a319-7ea793b7dd92)
+![ERD mapping to schema](https://github.com/user-attachments/assets/f9dc8351-f94e-4e2e-8914-78f1d6934dbe)
 
 ***
 
