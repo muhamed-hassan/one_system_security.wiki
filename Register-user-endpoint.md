@@ -26,28 +26,11 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{"name": "user zzz", "password": "1234ZZqw", "mobile": "07700900622", "email": "user_zzz@university.com", "systemActorId": "1"}' --header "Content-Type: application/json" --request POST http://localhost:8080/users
+curl --data "{ \"name\": \"Ethan hunt\", \"password\": \"1234AAaa\", \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.2020@gmail.com\", \"systemActorId\": 1 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
 ```
 
 > **Endpoint response example:**
 
 ```
-> POST /users HTTP/1.1
-> Host: localhost:8080
-> User-Agent: curl/7.83.1
-> Accept: */*
-> Content-Type: application/json
-> Content-Length: 151
->
-
-< HTTP/1.1 201 Created
-< Server: Apache-Coyote/1.1
-< X-Content-Type-Options: nosniff
-< X-XSS-Protection: 1; mode=block
-< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-< Pragma: no-cache
-< Expires: 0
-< X-Frame-Options: DENY
-< Content-Length: 0
-< Date: Tue, 24 Jan 2023 09:06:21 GMT
+Http status CREATED 201
 ```
