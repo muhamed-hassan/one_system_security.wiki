@@ -21,35 +21,13 @@
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+curl --data "{ \"username\": \"thomas_wilson\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate --write-out %header{Authorization}
 ```
 
 > **Endpoint response example:**
 
 ```
-> POST /authenticate HTTP/1.1
-> Host: localhost:8081
-> User-Agent: curl/7.83.1
-> Accept: */*
-> Content-Type: application/json
-> Content-Length: 52
->
-
-< HTTP/1.1 200 OK
-< Server: Apache-Coyote/1.1
-< Access-Control-Allow-Origin: *
-< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
-< Access-Control-Allow-Headers: *
-< Access-Control-Expose-Headers: *
-< X-Content-Type-Options: nosniff
-< X-XSS-Protection: 1; mode=block
-< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-< Pragma: no-cache
-< Expires: 0
-< X-Frame-Options: DENY
-< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV94IiwiZXhwIjoxNzE0NjM5NTA5LCJyb2wiOlsic2NyZWVuX25hbWVfeDEiLCJzY3JlZW5fbmFtZV94MiIsInNjcmVlbl9uYW1lX3gzIl19.7h0_I9arPA_Afanfl2AlcaCezOW3T6LHdpzqZ_TtOwei-gM2UrqZhCP0lkEkzW7Pr5eRe1lZSrzf8Om3VSG5wg
-< Content-Length: 0
-< Date: Wed, 01 May 2024 08:45:09 GMT
+Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJ0aG9tYXNfd2lsc29uIiwiaWF0IjoxNzk2NTkxMTAwLCJleHAiOjE3OTY2Nzc1MDAsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.SKznZ4MrAVDpD-H5c5kX23Mc02u-ysT7GVmu0FAlbrP-i-1Mp3cDK-tzfCVgHeXukiezmsFsbNyJusV4K6P6jg
 ```
 
 ***
@@ -78,33 +56,11 @@ curl --verbose --data '{ "username": "username_x", "password": "1234AAaa" }' --h
 > **Endpoint request example:** 
 
 ```
-curl --verbose --data '{ "username": "username_y", "password": "1234AAaa" }' --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+curl --data "{ \"username\": \"sophia_william\", \"password\": \"1234ZZqw\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate --write-out %header{Authorization}
 ```
 
 > **Endpoint response example:**
 
 ```
-> POST /authenticate HTTP/1.1
-> Host: localhost:8081
-> User-Agent: curl/7.83.1
-> Accept: */*
-> Content-Type: application/json
-> Content-Length: 52
->
-
-< HTTP/1.1 200 OK
-< Server: Apache-Coyote/1.1
-< Access-Control-Allow-Origin: *
-< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
-< Access-Control-Allow-Headers: *
-< Access-Control-Expose-Headers: *
-< X-Content-Type-Options: nosniff
-< X-XSS-Protection: 1; mode=block
-< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-< Pragma: no-cache
-< Expires: 0
-< X-Frame-Options: DENY
-< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJhdXRoZW50aWNhdGlvbi1jb21wb25lbnQiLCJzdWIiOiJ1c2VybmFtZV95IiwiZXhwIjoxNzE0NjQyODI3LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.vZH0OhUYEi6wL1ooXbOv0-52X7LaUDBJFhi0BfCJfXg2EmKz0g7bDmtXZn9nIobEroqqFljc9HmwRyBhzK5BPg
-< Content-Length: 0
-< Date: Wed, 01 May 2024 09:40:27 GMT
+Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJzb3BoaWFfd2lsbGlhbSIsImlhdCI6MTc5NjU5MTE3NCwiZXhwIjoxNzk2Njc3NTc0LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.S3e9veuZirNQChJxksm5UI1_0_OtECPDqEkLUsy6HR-jtKnzwM8qD213mvxXLKZTwogm7qB0xqYOHvGffiJf3A
 ```
