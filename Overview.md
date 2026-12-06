@@ -24,8 +24,8 @@
 
 * User management system:
   - `users-administration` => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
-    - `username` shall be generated based on `name` to be unique which will be used later during login
-      - Example: (firstName\_secondName)(-[1-9][0-9]*)*
+    - `username` shall be generated based on the `name` that is entered in the form of "firstName + secondName" to be unique which will be used later during login
+      - Example: (firstName\_secondName)`(-[1-9][0-9]*)?`
         - Generated `username` example from "Sarah Arthur" => **sarah_arthur** and in case of name duplication the generated username will be **sarah_arthur-1** and so  on ...
     - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
     - unsecured [out of scope]
