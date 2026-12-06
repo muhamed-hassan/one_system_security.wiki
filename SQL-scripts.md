@@ -1,4 +1,4 @@
-# `init_db.sql`:
+# init_db.sql:
 
 ```
 CREATE SCHEMA `system_security`;
@@ -12,7 +12,7 @@ SOURCE D:/initialize_system_settings.sql
 
 ***
 
-# `data_definition.sql`:
+# data_definition.sql:
 
 ```
 CREATE TABLE `system_security_configuration` (
@@ -100,7 +100,7 @@ CREATE TABLE `numeric_validation_rule` (
 
 ***
 
-# `initialize_system_settings.sql`:
+# initialize_system_settings.sql:
 
 ```
 INSERT INTO `system_actor` (`type`) 
