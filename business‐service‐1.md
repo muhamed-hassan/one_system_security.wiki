@@ -13,7 +13,7 @@
 
 # Use case diagram (user-b):
 
-![Use Case Diagram - user_b - business-service-1](https://github.com/user-attachments/assets/56c79041-cd04-4ceb-b98b-bf6936f19c96)
+![Use Case Diagram - user_b - business-service-1](https://github.com/user-attachments/assets/7e9860d7-d2dc-41ef-9196-34edd8e6a6a4)
 
 # RESTful endpoints design:
 
