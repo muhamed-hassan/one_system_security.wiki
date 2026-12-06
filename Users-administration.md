@@ -1,6 +1,6 @@
 # Use case diagram:
 
-![Use Case Diagram - users-administration](https://github.com/user-attachments/assets/5329869b-094c-473c-978c-72515b4e1bd8)
+![Use Case Diagram - users-administration](https://github.com/user-attachments/assets/8fe810ee-1850-478d-b74f-6fdf1949ca57)
 
 # RESTful endpoints design:
 
