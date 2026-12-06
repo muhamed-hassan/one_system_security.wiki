@@ -1,8 +1,8 @@
 # Credentials of registered users via `users_administration` to be able to access the secured endpoints:
 
-username_x/1234AAaa => ( Type 1 = `user_a` )
+* username_x / 1234AAaa => ( Type 1 = `user_a` )
 
-username_y/1234AAaa => ( Type 2 = `user_b` )
+* username_y / 1234AAaa => ( Type 2 = `user_b` )
 
 ***
 
