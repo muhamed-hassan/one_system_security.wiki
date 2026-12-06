@@ -9,7 +9,7 @@
     - [ERD](https://github.com/muhamed-hassan/one_system_security/wiki/ERD)
     - [ERD mapping to schema](https://github.com/muhamed-hassan/one_system_security/wiki/ERD-mapping-to-schema)
   * Implementation phase
-    - TODO
+    - [SQL scripts](https://github.com/muhamed-hassan/one_system_security/wiki/SQL-scripts)
 
 * Authentication / Authorization flow:
   - [Web-frontend channel](https://github.com/muhamed-hassan/one_system_security/wiki/Authentication%E2%80%90Authorization-flow-(Web%E2%80%90frontend-Channel))
