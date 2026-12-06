@@ -3,7 +3,7 @@ After valid login using `authentication` service, you can access multiple endpoi
 ***
 ***
 
-# Try DELETE http-verb:
+# Try HTTP method of DELETE :
 
 - **Controller:** `SampleController`
 - **DELETE** `/business-service-2/resources`
