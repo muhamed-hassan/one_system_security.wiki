@@ -14,7 +14,7 @@
     - enrolling in certain subjects during a certain semester, 
     - ... etc
 
-* Business activities tables can be added to the current `db\data_definition.sql` as well. Just rename the `schema` to simulate a business real world case.
+* Business activities tables can be added to this script `data_definition.sql` as well. Just rename the `schema` to simulate a business real world case.
 
 * Remove the `security-layer` over RESTful-endpoints that are responsible of integration with other systems because they're secured by design. They are known ONLY for those other systems during asynchronous-integration utilizing **scheduled-jobs**.
 
