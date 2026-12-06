@@ -2,4 +2,6 @@
 
 ***
 
-[Contract](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/core/userdetails/UserDetails.html) of `user` table from [spring-security project](https://en.wikipedia.org/wiki/Spring_Security).
+# Notes:
+
+Used attributes in `User` entity came from [**UserDetails**](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/core/userdetails/UserDetails.html) which is a part of [spring-security project](https://en.wikipedia.org/wiki/Spring_Security).
