@@ -18,9 +18,9 @@
       ```
   - Run from the command prompt: 
     - ```
-      cd users_administration
+      cd users-administration
       mvn clean package
-      java -jar target\users_administration-1.0.jar
+      java -jar target\users-administration-1.0.jar
       ```
 
 * `Authentication` service for login purposes.
