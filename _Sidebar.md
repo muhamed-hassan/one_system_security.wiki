@@ -4,9 +4,12 @@
 
 * [Overview](https://github.com/muhamed-hassan/one_system_security/wiki/Overview)
 
-* [ERD](https://github.com/muhamed-hassan/one_system_security/wiki/ERD)
-
-* [ERD mapping to schema](https://github.com/muhamed-hassan/one_system_security/wiki/ERD-mapping-to-schema)
+* Database work:
+  * Design phase
+    - [ERD](https://github.com/muhamed-hassan/one_system_security/wiki/ERD)
+    - [ERD mapping to schema](https://github.com/muhamed-hassan/one_system_security/wiki/ERD-mapping-to-schema)
+  * Implementation phase
+    - TODO
 
 * Authentication / Authorization flow:
   - [Web-frontend channel](https://github.com/muhamed-hassan/one_system_security/wiki/Authentication%E2%80%90Authorization-flow-(Web%E2%80%90frontend-Channel))
