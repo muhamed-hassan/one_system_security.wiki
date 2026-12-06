@@ -17,6 +17,6 @@
 
 # RESTful endpoints design:
 
-* [Try HTTP method of DELETE](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_b)#try-delete-http-verb)
+* [Try HTTP method of DELETE](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_b)#try-http-method-of-delete)
 
-* [Try HTTP method of PUT](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_b)#try-put-http-verb)
+* [Try HTTP method of PUT](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_b)#try-http-method-of-put)
