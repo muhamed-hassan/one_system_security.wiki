@@ -1,3 +1,7 @@
+![502558979-af7ad74d-3565-4be3-a6e0-ef66b515b6bd](https://github.com/user-attachments/assets/909dca1b-9cc9-430a-b043-6f535c6bfaa5)
+
+***
+
 - **Controller:** `UserController`
 - **POST** `/users`
 - **Request:**
