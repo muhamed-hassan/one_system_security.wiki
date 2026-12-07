@@ -1,6 +1,5 @@
-After valid login using `authentication` service, you can access multiple endpoints based on your system-actor-type for a certain period of time based on a configuration called `jwtTokenExpirationTime`
+![536661184-bf457b4a-c97b-4c99-a042-257348a24b08](https://github.com/user-attachments/assets/7d60b255-6a15-4e78-a0a2-aaae138bd8d1)
 
-***
 ***
 
 # Post a new message:
@@ -14,7 +13,7 @@ After valid login using `authentication` service, you can access multiple endpoi
 - **Response:** 
   - HttpStatus: 201
 
-# Test case:
+## Test case:
 
 ```
 curl --verbose --data "{ \"body\": \"hello world sec\" }" --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJ0aG9tYXNfd2lsc29uIiwiaWF0IjoxNzk2NjI0NjIwLCJleHAiOjE3OTY3MTEwMjAsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.fSHz2xVFX9VeKKxmLHb9-uwuiN-G9vEE9V3dzavgtviSYOi3qIlm99SXXcswsthqTNGrqnkIC2SSclmq2Js2hw" --header "Content-Type: application/json" --request POST http://localhost:8082/business-service-1/resources
@@ -67,7 +66,7 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 
 > **Endpoint request example:** 
 
-# Test case:
+## Test case:
 
 ```
 curl --verbose --header "Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJ0aG9tYXNfd2lsc29uIiwiaWF0IjoxNzk2NjI0NjIwLCJleHAiOjE3OTY3MTEwMjAsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.fSHz2xVFX9VeKKxmLHb9-uwuiN-G9vEE9V3dzavgtviSYOi3qIlm99SXXcswsthqTNGrqnkIC2SSclmq2Js2hw" --header "Accept: application/json" --request GET http://localhost:8082/business-service-1/resources
