@@ -177,7 +177,7 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 > register user with invalid inputs to trigger validation messages in an accumulated manner ✅
 
 ```
-curl --verbose --data "{ \"name\": \"fala7 i3rabi -_-\", \"password\": \"@#@xx$x$xx -_-\", \"mobile\": \"077$090#622 -_-\", \"email\": \"$-$_***@gmail.-_-\", \"systemActorId\": 2 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
+curl --verbose --data "{ \"name\": \"fala7 i3rabi\", \"password\": \"@#@xx$x$xx\", \"mobile\": \"077$090#622\", \"email\": \"$-$_***@gmail.c0m\", \"systemActorId\": 2 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
 * Host localhost:8080 was resolved.
