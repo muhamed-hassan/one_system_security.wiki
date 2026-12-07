@@ -19,7 +19,7 @@
 
 # RESTful endpoints design:
 
-### Accessible endpoint for username `sophia_william` which is from system actor type `user_b`
+### Accessible endpoints for username `sophia_william` which is from system actor type `user_b`
 
 * [Try HTTP method of DELETE](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_b)#try-http-method-of-delete)
 
