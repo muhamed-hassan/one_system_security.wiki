@@ -11,32 +11,42 @@
 - **Data Storage READ**:
   - Get a list of system actor models
 
-> **Endpoint request example:** 
+***
+***
+
+# Test cases:
+
+> retrieving available system actors ✅
 
 ```
 curl --verbose --header "Accept: application/json" --request GET http://localhost:8080/system-actors
-```
 
-> **Endpoint response example:**
-
-```
+Note: Unnecessary use of -X or --request, GET is already inferred.
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+* using HTTP/1.x
 > GET /system-actors HTTP/1.1
 > Host: localhost:8080
-> User-Agent: curl/7.83.1
+> User-Agent: curl/8.13.0
 > Accept: application/json
 >
-
 < HTTP/1.1 200 OK
 < Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
 < X-Content-Type-Options: nosniff
 < X-XSS-Protection: 1; mode=block
 < Cache-Control: no-cache, no-store, max-age=0, must-revalidate
 < Pragma: no-cache
 < Expires: 0
 < X-Frame-Options: DENY
-< Set-Cookie: JSESSIONID=E4C7AEF922AFCD81AA33BFB7009E7ADA; Path=/; HttpOnly
 < Content-Type: application/json;charset=UTF-8
 < Transfer-Encoding: chunked
-< Date: Wed, 25 Oct 2023 06:55:26 GMT
-< [{"id": 1, "type": "user_a"}, {"id": 2, "type": "user_b"}]
+< Date: Mon, 07 Dec 2026 06:22:29 GMT
+<
+[{"id":1,"type":"user_a"},{"id":2,"type":"user_b"}]* Connection #0 to host localhost left intact
 ```
