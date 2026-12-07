@@ -171,3 +171,44 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 <
 * Connection #0 to host localhost left intact
 ```
+
+***
+
+> register user with data that has invalid format to trigger all validation messages ✅
+
+```
+curl --verbose --data "{ \"name\": \"fala7 i3rabi -_-\", \"password\": \"@#@xx$x$xx -_-\", \"mobile\": \"077$090#622 -_-\", \"email\": \"$-$_***@gmail.-_-\", \"systemActorId\": 1 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+* using HTTP/1.x
+> POST /users HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 139
+>
+* upload completely sent off: 139 bytes
+< HTTP/1.1 400 Bad Request
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Mon, 07 Dec 2026 06:21:29 GMT
+< Connection: close
+<
+{"name":"Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 100 characters.","password":"Password should be a mixture of at least 8 characters made of lower/upper case letters and digits.","email":"Email format is invalid.","mobile":"Mobile contains invalid characters which shall be in the form of 07123456789."}* shutting down connection #0
+```
