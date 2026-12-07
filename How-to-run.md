@@ -4,9 +4,6 @@
 
 # Instructions:
 
-* Start MySQL server dbms
-  - execute `db\schema.sql` and `db\initialize_system_settings.sql` once
-
 * `Users administration` service for registering citizens over a country:
   - DB connection configuration:
     - ```
