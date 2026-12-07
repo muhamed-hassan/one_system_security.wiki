@@ -1,3 +1,7 @@
+![502559169-170a549c-9371-488e-a847-ff17323b70fe](https://github.com/user-attachments/assets/57d6121e-120f-4c58-bd80-8c343a6286fe)
+
+***
+
 - **Controller:** `JwtAuthenticationFilter`
 - **POST** `/authenticate`
 - **Request:**
