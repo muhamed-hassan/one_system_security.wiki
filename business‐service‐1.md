@@ -1,8 +1,3 @@
-You can access multiple endpoints based on the system-actor-type that the logged-in user belongs to it, after a valid login using `authentication` service for a certain period of time based on a configuration called `jwtTokenExpirationTime`.
-
-***
-***
-
 # Use case diagram (user-a):
 
 ![Use Case Diagram - user_a - business-service-1](https://github.com/user-attachments/assets/c6ab04a0-9603-41ff-bbbb-1c38a8480f46)
@@ -15,7 +10,6 @@ You can access multiple endpoints based on the system-actor-type that the logged
 
 * [Get message contains an authenticated username](https://github.com/muhamed-hassan/one_system_security/wiki/business%E2%80%90service%E2%80%901-(user_a)#get-message-contains-an-authenticated-username)
 
-***
 ***
 
 # Use case diagram (user-b): 
