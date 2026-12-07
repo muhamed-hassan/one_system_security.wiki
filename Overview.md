@@ -34,10 +34,12 @@
     - is added to control the login process from a central location.
 
 * Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken from the authentication:
-  - `business-service-1`
-  - `business-service-2`
-  - ..
-  - `business-service-N`
+  - You can access multiple endpoints based on the system-actor-type that the logged-in user belongs to it, after a valid login using `authentication` service for a certain period of time based on a configuration called `jwtTokenExpirationTime`.
+  - Sample of business services
+    - `business-service-1`
+    - `business-service-2`
+    - ..
+    - `business-service-N`
 
 ***
 
