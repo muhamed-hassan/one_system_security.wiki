@@ -21,7 +21,7 @@
 
 # Test cases:
 
-> Do login using the previously 2 registered users ✅
+> login using the previously 2 registered users ✅
 
 ```
 curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
@@ -99,7 +99,7 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 
 ***
 
-> Do login with invalid credentials ✅
+> login with invalid credentials ✅
 
 ```
 curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
