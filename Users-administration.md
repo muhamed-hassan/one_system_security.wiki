@@ -10,4 +10,4 @@
 
 # Administrative endpoints:
 
-* [Get system actor models endpoint](https://github.com/muhamed-hassan/one_system_security/wiki/Get-system-actor-models-endpoint)
+* [Get system actors endpoint](https://github.com/muhamed-hassan/one_system_security/wiki/Get-system-actors-endpoint)
