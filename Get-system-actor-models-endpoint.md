@@ -1,3 +1,7 @@
+![524744936-98c1fc12-e6d6-47c3-b77e-ac69f9b80bad](https://github.com/user-attachments/assets/44969f5a-2001-4276-b2e2-3e8c4101b9a0)
+
+***
+
 - **Controller:** `SystemActorController`
 - **GET** `/system-actors`
 - **Request:**
