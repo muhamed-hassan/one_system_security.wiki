@@ -23,14 +23,77 @@
   - Creates a user entity with proper active flags
     - Encrypt password field
 
-> **Endpoint request example:** 
+***
+***
+
+# Test cases:
+
+> register 2 users with the available types of existing system actors as below: ✅
 
 ```
-curl --data "{ \"name\": \"Ethan hunt\", \"password\": \"1234AAaa\", \"mobile\": \"07700955503\", \"email\": \"ethan.hunt.2020@gmail.com\", \"systemActorId\": 1 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
-```
+curl --verbose --data "{ \"name\": \"Thomas Wilson\", \"password\": \"1234AAaa\", \"mobile\": \"07700900622\", \"email\": \"thomas_wilson@gmail.com\", \"systemActorId\": 1 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
 
-> **Endpoint response example:**
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+* using HTTP/1.x
+> POST /users HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 132
+>
+* upload completely sent off: 132 bytes
+< HTTP/1.1 201 Created
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Length: 0
+< Date: Mon, 07 Dec 2026 06:18:37 GMT
+<
+* Connection #0 to host localhost left intact
 
-```
-Http status CREATED 201
+========================================================================================================================================================
+
+curl --verbose --data "{ \"name\": \"Sophia William\", \"password\": \"1234ZZqw\", \"mobile\": \"07700900555\", \"email\": \"sophia_william@gmail.com\", \"systemActorId\": 2 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
+* using HTTP/1.x
+> POST /users HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 134
+>
+* upload completely sent off: 134 bytes
+< HTTP/1.1 201 Created
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Length: 0
+< Date: Mon, 07 Dec 2026 06:19:46 GMT
 ```
