@@ -1,3 +1,8 @@
+You can access multiple endpoints based on the system-actor-type that the logged-in user belongs to it, after a valid login using `authentication` service for a certain period of time based on a configuration called `jwtTokenExpirationTime`.
+
+***
+***
+
 # Use case diagram (user-a):
 
 ![Use Case Diagram - user_a - business-service-1](https://github.com/user-attachments/assets/c6ab04a0-9603-41ff-bbbb-1c38a8480f46)
