@@ -64,7 +64,7 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 <
 * Connection #0 to host localhost left intact
 
-========================================================================================================================================================
+======================================================================================================================
 
 curl --verbose --data "{ \"name\": \"Sophia William\", \"password\": \"1234ZZqw\", \"mobile\": \"07700900555\", \"email\": \"sophia_william@gmail.com\", \"systemActorId\": 2 }" --header "Content-Type: application/json" --request POST http://localhost:8080/users
 
