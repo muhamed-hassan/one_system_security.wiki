@@ -1,5 +1,3 @@
-# `user-a`:
-
 - **Controller:** `JwtAuthenticationFilter`
 - **POST** `/authenticate`
 - **Request:**
@@ -16,51 +14,241 @@
     - where `<JWT-TOKEN>` will has the accessible UI-screens in a decoded form
   - HttpStatus: 200
 - **Data Storage READ:**
-  - Accessible UI-screens => **screen_name_x1,screen_name_x2,screen_name_x3**
-
-> **Endpoint request example:** 
-
-```
-curl --data "{ \"username\": \"thomas_wilson\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate --write-out %header{Authorization}
-```
-
-> **Endpoint response example:**
-
-```
-Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJ0aG9tYXNfd2lsc29uIiwiaWF0IjoxNzk2NTkxMTAwLCJleHAiOjE3OTY2Nzc1MDAsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.SKznZ4MrAVDpD-H5c5kX23Mc02u-ysT7GVmu0FAlbrP-i-1Mp3cDK-tzfCVgHeXukiezmsFsbNyJusV4K6P6jg
-```
+  - Accessible UI-screens by a certain system actor that this user belongs to.
 
 ***
 ***
 
-# `user-b`:
+# Test cases:
 
-- **Controller:** `JwtAuthenticationFilter`
-- **POST** `/authenticate`
-- **Request:**
-  - Body: `{username: text, password: text}`
-    - Constraints:
-      - `username` 
-        - is required 
-      - `password` 
-        - is required 
-  - Headers:
-    - Content-Type: `application/json`
-- **Response:** 
-  - Header: `Authorization: Bearer <JWT-TOKEN>` 
-    - where `<JWT-TOKEN>` will has the accessible UI-screens in a decoded form
-  - HttpStatus: 200
-- **Data Storage READ:**
-  - Accessible UI-screens => **screen_name_x4,screen_name_x5,screen_name_x6**
-
-> **Endpoint request example:** 
+> Do login using the previously 2 registered users ✅
 
 ```
-curl --data "{ \"username\": \"sophia_william\", \"password\": \"1234ZZqw\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate --write-out %header{Authorization}
+curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8081 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8081...
+* Connected to localhost (::1) port 8081
+* using HTTP/1.x
+> POST /authenticate HTTP/1.1
+> Host: localhost:8081
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 55
+>
+* upload completely sent off: 55 bytes
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJ0aG9tYXNfd2lsc29uIiwiaWF0IjoxNzk2NjI0NjIwLCJleHAiOjE3OTY3MTEwMjAsInJvbCI6WyJzY3JlZW5fbmFtZV94MSIsInNjcmVlbl9uYW1lX3gyIiwic2NyZWVuX25hbWVfeDMiXX0.fSHz2xVFX9VeKKxmLHb9-uwuiN-G9vEE9V3dzavgtviSYOi3qIlm99SXXcswsthqTNGrqnkIC2SSclmq2Js2hw
+< Content-Length: 0
+< Date: Mon, 07 Dec 2026 06:23:41 GMT
+<
+* Connection #0 to host localhost left intact
+
+=====================================================================================================================
+
+curl --verbose --data "{ \"username\": \"sophia_william\", \"password\": \"1234ZZqw\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8081 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8081...
+* Connected to localhost (::1) port 8081
+* using HTTP/1.x
+> POST /authenticate HTTP/1.1
+> Host: localhost:8081
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 56
+>
+* upload completely sent off: 56 bytes
+< HTTP/1.1 200 OK
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Authorization: Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJzb3BoaWFfd2lsbGlhbSIsImlhdCI6MTc5NjYyNDY1NSwiZXhwIjoxNzk2NzExMDU1LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.ZsfFu5TApFzlW40u7zgUywBcrRocQLorgN-Vl-8smZSMJE9cVP-9pprzcHiaQJzMpuxt3h4DTMj3wiMbcp-_iw
+< Content-Length: 0
+< Date: Mon, 07 Dec 2026 06:24:15 GMT
+<
+* Connection #0 to host localhost left intact
 ```
 
-> **Endpoint response example:**
+***
+
+> Do login with invalid credentials ✅
 
 ```
-Bearer eyJ0eXAiOiJqd3QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJkdW1teV9uYW1lX29mX2F1dG9tYXRlZF9zeXN0ZW0iLCJzdWIiOiJzb3BoaWFfd2lsbGlhbSIsImlhdCI6MTc5NjU5MTE3NCwiZXhwIjoxNzk2Njc3NTc0LCJyb2wiOlsic2NyZWVuX25hbWVfeDQiLCJzY3JlZW5fbmFtZV94NSIsInNjcmVlbl9uYW1lX3g2Il19.S3e9veuZirNQChJxksm5UI1_0_OtECPDqEkLUsy6HR-jtKnzwM8qD213mvxXLKZTwogm7qB0xqYOHvGffiJf3A
+curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8081 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8081...
+* Connected to localhost (::1) port 8081
+* using HTTP/1.x
+> POST /authenticate HTTP/1.1
+> Host: localhost:8081
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 47
+>
+* upload completely sent off: 47 bytes
+< HTTP/1.1 400 Bad Request
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Type: application/json;charset=ISO-8859-1
+< Transfer-Encoding: chunked
+< Date: Mon, 07 Dec 2026 06:44:05 GMT
+< Connection: close
+<
+{"message":"Invalid credentials"}* shutting down connection #0
+
+=====================================================================================================================
+
+curl --verbose --data "{ \"username\": \"\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8081 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8081...
+* Connected to localhost (::1) port 8081
+* using HTTP/1.x
+> POST /authenticate HTTP/1.1
+> Host: localhost:8081
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 42
+>
+* upload completely sent off: 42 bytes
+< HTTP/1.1 400 Bad Request
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Type: application/json;charset=ISO-8859-1
+< Transfer-Encoding: chunked
+< Date: Mon, 07 Dec 2026 06:44:56 GMT
+< Connection: close
+<
+{"message":"Invalid credentials"}* shutting down connection #0
+
+=====================================================================================================================
+
+curl --verbose --data "{ \"username\": \"thomas_wilson\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8081 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8081...
+* Connected to localhost (::1) port 8081
+* using HTTP/1.x
+> POST /authenticate HTTP/1.1
+> Host: localhost:8081
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 31
+>
+* upload completely sent off: 31 bytes
+< HTTP/1.1 400 Bad Request
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Type: application/json;charset=ISO-8859-1
+< Transfer-Encoding: chunked
+< Date: Mon, 07 Dec 2026 06:45:50 GMT
+< Connection: close
+<
+{"message":"Invalid credentials"}* shutting down connection #0
+
+=====================================================================================================================
+
+curl --verbose --data "{ \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* Host localhost:8081 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8081...
+* Connected to localhost (::1) port 8081
+* using HTTP/1.x
+> POST /authenticate HTTP/1.1
+> Host: localhost:8081
+> User-Agent: curl/8.13.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 26
+>
+* upload completely sent off: 26 bytes
+< HTTP/1.1 400 Bad Request
+< Server: Apache-Coyote/1.1
+< Access-Control-Allow-Origin: *
+< Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+< Access-Control-Allow-Headers: *
+< Access-Control-Expose-Headers: *
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+< Pragma: no-cache
+< Expires: 0
+< X-Frame-Options: DENY
+< Content-Type: application/json;charset=ISO-8859-1
+< Transfer-Encoding: chunked
+< Date: Mon, 07 Dec 2026 06:46:14 GMT
+< Connection: close
+<
+{"message":"Invalid credentials"}* shutting down connection #0
 ```
