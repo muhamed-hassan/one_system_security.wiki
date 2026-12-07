@@ -13,7 +13,7 @@
     - Content-Type: `application/json`
   - HttpStatus: 200
 - **Data Storage READ**:
-  - Get a list of system actor models
+  - Get a list of system actors
 
 ***
 ***
