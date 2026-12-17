@@ -66,11 +66,20 @@ CREATE TABLE `granted_authority` (
   FOREIGN KEY (`screen_id`) REFERENCES `screen` (`id`)
 );
 
+CREATE TABLE `web_service` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(50) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY (`name`)
+);
+
 CREATE TABLE `validator` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(100) NOT NULL,
+  `web_service_id` INT UNSIGNED NOT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY (`name`)
+  UNIQUE KEY (`name`, `web_service_id`),
+  FOREIGN KEY (`web_service_id`) REFERENCES `web_service` (`id`)
 );
 
 CREATE TABLE `validation_rule` (
@@ -125,7 +134,9 @@ INSERT INTO `granted_authority` (`system_actor_id`, `screen_id`)
 INSERT INTO `granted_authority` (`system_actor_id`, `screen_id`) 
     VALUES ( (SELECT `id` FROM `system_actor` WHERE `type` = 'user_b' ), (SELECT `id` FROM `screen` WHERE `name` = 'screen_name_x6' ) );        
 
-INSERT INTO `validator` ( `name` ) VALUES ( 'UserValidator' );
+INSERT INTO `web_service` ( `name` ) VALUES ( 'users-administration' );
+
+INSERT INTO `validator` ( `name`, `web_service_id` ) VALUES ( 'UserValidator',  (SELECT `id` FROM `web_service` WHERE `name` = 'users-administration') );
 
 INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
     VALUES ( 'name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 100 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'UserValidator') );
