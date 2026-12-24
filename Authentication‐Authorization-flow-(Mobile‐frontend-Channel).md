@@ -1,6 +1,6 @@
-# Abstract example:
+![Authentication-Authorization flow (Mobile-frontend channel)](https://github.com/user-attachments/assets/a04afb01-4393-43a5-9241-69da83d9f77f)
 
-![Authentication-Authorization flow (Mobile-frontend channel)](https://github.com/user-attachments/assets/f99c568a-7555-4da0-a885-e04db605c641)
+***
 
 Request-URL => `http[s]://<DNS-HOST-SERVER>/authenticate`
 
