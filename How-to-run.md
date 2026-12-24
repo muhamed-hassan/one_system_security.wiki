@@ -14,9 +14,6 @@
     ```
 
 * `System security` service:
-  - Used for:
-    - registering citizens over a country.
-    - login purposes.
   - Run from the command prompt:
     - ```
       cd system-security
@@ -24,7 +21,7 @@
       java -jar target\system-security-1.0.jar
       ```
 
-* Business services represent business activities upon applying automation from a manual-system which interact with the frontend channels that have the below common configuration:
+* Business services:
   - `business-service-1`
   - `business-service-2`
   - Run from the command prompt:
