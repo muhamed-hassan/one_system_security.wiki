@@ -22,19 +22,11 @@
 
 # Example:
 
-* User management system:
-  - `users-administration` => This RESTful service is part of another system that is made specifically to be a central storage of users in a country.
-    - `username` shall be generated based on the `name` that is entered in the form of "firstName + secondName" to be unique which will be used later during login
-      - Example: (firstName\_secondName)`(-[1-9][0-9]*)?`
-        - Generated `username` example from "Sarah Arthur" => **sarah_arthur** and in case of name duplication the generated username will be **sarah_arthur-1**, **sarah_arthur-2**, ..., **sarah_arthur-N**.
-    - `password` shall be generated using certain rules of complexity, then the created account request (username/password) is sent via email to the end user
-    - unsecured [out of scope]
-    - accepts a json payload of `user` who is a [system-actor](https://en.wikipedia.org/wiki/Actor_(UML)) from a certain type, so he/she can access the externalized service from outside properly
-  - `authentication`: 
-    - is added to control the login process from a central location.
+* System security:
+  - Used to register users of a system and login purposes.
 
-* Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken from the authentication:
-  - You can access multiple endpoints based on the system-actor-type that the logged-in user belongs to it, after a valid login using `authentication` service for a certain period of time based on a configuration called `jwtTokenExpirationTime`.
+* Business components can be added later as below where you just configure them to authorize any access to its endpoints after getting the jwtToken during the login process:
+  - You can access multiple endpoints based on the system-actor-type that the logged-in user belongs to it, after a valid login for a certain period of time based on a configuration called `jwtTokenExpirationTime`.
   - Sample of business services
     - `business-service-1`
     - `business-service-2`
@@ -50,7 +42,7 @@
 
 * authorization flow: 
   - decoding 'rol' property so the [Frontend (WEB | MOBILE)] can understand the authorization level of a user AKA the UI screens to be displayed.
-  - exchanging [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token) with subsequent requests as an 'Authorization' header after successful authentication during calling backend REST endpoints 
+  - exchanging [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token) with subsequent requests as an 'Authorization' header after successful authentication during calling backend RESTful endpoints 
     - Used form in action: `Authorization: Bearer <JWT-TOKEN>`
 
 * for moderate user experience, [JWT-token](https://en.wikipedia.org/wiki/JSON_Web_Token) expiration is set to 1 day:
@@ -62,7 +54,7 @@
 ***
 ***
 
-# Example of a university system
+# Example of a university system:
 
 1 network with n sub-networks planned via `network engineers` during the design phase using the help of `Internal IT Unit`.
 
