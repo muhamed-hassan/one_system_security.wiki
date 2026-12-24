@@ -1,4 +1,4 @@
-![ERD](https://github.com/user-attachments/assets/b2805670-a67b-452b-a5cc-60abc5c8c4ea)
+![ERD](https://github.com/user-attachments/assets/e8e589e7-8d51-4e59-b52a-984ce03ae584)
 
 ***
 
