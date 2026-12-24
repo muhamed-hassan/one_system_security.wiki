@@ -28,17 +28,17 @@
 > login using the previously 2 registered users ✅
 
 ```
-curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
+curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/authenticate 
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
-* Host localhost:8081 was resolved.
+* Host localhost:8080 was resolved.
 * IPv6: ::1
 * IPv4: 127.0.0.1
-*   Trying [::1]:8081...
-* Connected to localhost (::1) port 8081
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
 * using HTTP/1.x
 > POST /authenticate HTTP/1.1
-> Host: localhost:8081
+> Host: localhost:8080
 > User-Agent: curl/8.13.0
 > Accept: */*
 > Content-Type: application/json
@@ -65,17 +65,17 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 
 =====================================================================================================================
 
-curl --verbose --data "{ \"username\": \"sophia_william\", \"password\": \"1234ZZqw\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+curl --verbose --data "{ \"username\": \"sophia_william\", \"password\": \"1234ZZqw\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/authenticate
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
-* Host localhost:8081 was resolved.
+* Host localhost:8080 was resolved.
 * IPv6: ::1
 * IPv4: 127.0.0.1
-*   Trying [::1]:8081...
-* Connected to localhost (::1) port 8081
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
 * using HTTP/1.x
 > POST /authenticate HTTP/1.1
-> Host: localhost:8081
+> Host: localhost:8080
 > User-Agent: curl/8.13.0
 > Accept: */*
 > Content-Type: application/json
@@ -106,17 +106,17 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 > login with invalid credentials ✅
 
 ```
-curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
+curl --verbose --data "{ \"username\": \"thomas_wilson\", \"password\": \"\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/authenticate 
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
-* Host localhost:8081 was resolved.
+* Host localhost:8080 was resolved.
 * IPv6: ::1
 * IPv4: 127.0.0.1
-*   Trying [::1]:8081...
-* Connected to localhost (::1) port 8081
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
 * using HTTP/1.x
 > POST /authenticate HTTP/1.1
-> Host: localhost:8081
+> Host: localhost:8080
 > User-Agent: curl/8.13.0
 > Accept: */*
 > Content-Type: application/json
@@ -144,17 +144,17 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 
 =====================================================================================================================
 
-curl --verbose --data "{ \"username\": \"\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+curl --verbose --data "{ \"username\": \"\", \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/authenticate
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
-* Host localhost:8081 was resolved.
+* Host localhost:8080 was resolved.
 * IPv6: ::1
 * IPv4: 127.0.0.1
-*   Trying [::1]:8081...
-* Connected to localhost (::1) port 8081
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
 * using HTTP/1.x
 > POST /authenticate HTTP/1.1
-> Host: localhost:8081
+> Host: localhost:8080
 > User-Agent: curl/8.13.0
 > Accept: */*
 > Content-Type: application/json
@@ -182,17 +182,17 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 
 =====================================================================================================================
 
-curl --verbose --data "{ \"username\": \"thomas_wilson\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate 
+curl --verbose --data "{ \"username\": \"thomas_wilson\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/authenticate 
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
-* Host localhost:8081 was resolved.
+* Host localhost:8080 was resolved.
 * IPv6: ::1
 * IPv4: 127.0.0.1
-*   Trying [::1]:8081...
-* Connected to localhost (::1) port 8081
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
 * using HTTP/1.x
 > POST /authenticate HTTP/1.1
-> Host: localhost:8081
+> Host: localhost:8080
 > User-Agent: curl/8.13.0
 > Accept: */*
 > Content-Type: application/json
@@ -220,17 +220,17 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 
 =====================================================================================================================
 
-curl --verbose --data "{ \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8081/authenticate
+curl --verbose --data "{ \"password\": \"1234AAaa\" }" --header "Content-Type: application/json" --request POST http://localhost:8080/authenticate
 
 Note: Unnecessary use of -X or --request, POST is already inferred.
-* Host localhost:8081 was resolved.
+* Host localhost:8080 was resolved.
 * IPv6: ::1
 * IPv4: 127.0.0.1
-*   Trying [::1]:8081...
-* Connected to localhost (::1) port 8081
+*   Trying [::1]:8080...
+* Connected to localhost (::1) port 8080
 * using HTTP/1.x
 > POST /authenticate HTTP/1.1
-> Host: localhost:8081
+> Host: localhost:8080
 > User-Agent: curl/8.13.0
 > Accept: */*
 > Content-Type: application/json
