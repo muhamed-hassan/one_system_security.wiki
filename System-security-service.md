@@ -1,6 +1,6 @@
 # Use case diagram:
 
-TODO
+![Use case diagram - system security service](https://github.com/user-attachments/assets/3b296116-c318-4a19-a0df-2f03a7a251ff)
 
 ***
 
