@@ -19,9 +19,17 @@ CREATE TABLE `system_security_configuration` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `jwt_secret` VARCHAR(250) NOT NULL,
   `jwt_expiration` INT UNSIGNED NOT NULL,
-  `authentication_path` VARCHAR(100) NOT NULL,
   `automated_system_name` VARCHAR(100) NOT NULL,
   PRIMARY KEY (`id`)
+);
+
+CREATE TABLE `unsecured_path` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `path` VARCHAR(100) NOT NULL,
+  `system_security_configuration_id` INT UNSIGNED NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY (`path`),
+  FOREIGN KEY (`system_security_configuration_id`) REFERENCES `system_security_configuration` (`id`)
 );
 
 CREATE TABLE `system_actor` (
@@ -112,11 +120,18 @@ CREATE TABLE `numeric_validation_rule` (
 # initialize_system_settings.sql:
 
 ```
+INSERT INTO `system_security_configuration` (`jwt_secret`, `jwt_expiration`, `automated_system_name`) 
+    VALUES ('QiiKLh_g0-CmQlx-foyJ0HA_Qnqk5hB5deXTiFCnLzs3NLSwjGzazVOiWEZvB3sCxyQiR2IQJcl5PAqfxzzF-69E18tozdtDXVKChEqT4gTIv66WGKGrfR_anOayiKoZ139CZ_RL0mv9bYYE18J0EdttknsNTR9s7ONc4DNs8Nc', 86400000, 'dummy_name_of_automated_system');
+
+INSERT INTO `unsecured_path` (`path`, `system_security_configuration_id`)
+    VALUES ('/authenticate', (SELECT `id` FROM `system_security_configuration`));
+INSERT INTO `unsecured_path` (`path`, `system_security_configuration_id`)
+    VALUES ('/system-actors', (SELECT `id` FROM `system_security_configuration`));
+INSERT INTO `unsecured_path` (`path`, `system_security_configuration_id`)
+    VALUES ('/users', (SELECT `id` FROM `system_security_configuration`));  
+
 INSERT INTO `system_actor` (`type`) 
     VALUES ('user_a'), ('user_b');
-
-INSERT INTO `system_security_configuration` (`jwt_secret`, `jwt_expiration`, `authentication_path`, `automated_system_name`) 
-    VALUES ('QiiKLh_g0-CmQlx-foyJ0HA_Qnqk5hB5deXTiFCnLzs3NLSwjGzazVOiWEZvB3sCxyQiR2IQJcl5PAqfxzzF-69E18tozdtDXVKChEqT4gTIv66WGKGrfR_anOayiKoZ139CZ_RL0mv9bYYE18J0EdttknsNTR9s7ONc4DNs8Nc', 86400000, '/authenticate', 'dummy_name_of_automated_system');
 
 INSERT INTO `screen` (`name`) 
     VALUES ('screen_name_x1'), ('screen_name_x2'), ('screen_name_x3'), ('screen_name_x4'), ('screen_name_x5'), ('screen_name_x6');
@@ -134,9 +149,9 @@ INSERT INTO `granted_authority` (`system_actor_id`, `screen_id`)
 INSERT INTO `granted_authority` (`system_actor_id`, `screen_id`) 
     VALUES ( (SELECT `id` FROM `system_actor` WHERE `type` = 'user_b' ), (SELECT `id` FROM `screen` WHERE `name` = 'screen_name_x6' ) );        
 
-INSERT INTO `web_service` ( `name` ) VALUES ( 'users-administration' );
+INSERT INTO `web_service` ( `name` ) VALUES ( 'system-security' );
 
-INSERT INTO `validator` ( `name`, `web_service_id` ) VALUES ( 'UserValidator',  (SELECT `id` FROM `web_service` WHERE `name` = 'users-administration') );
+INSERT INTO `validator` ( `name`, `web_service_id` ) VALUES ( 'UserValidator',  (SELECT `id` FROM `web_service` WHERE `name` = 'system-security') );
 
 INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
     VALUES ( 'name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 100 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'UserValidator') );
