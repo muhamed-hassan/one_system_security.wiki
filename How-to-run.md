@@ -4,39 +4,27 @@
 
 # Instructions:
 
-* `Users administration` service for registering citizens over a country:
-  - DB connection configuration:
-    - ```
-      spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
-      spring.datasource.driverClassName=com.mysql.jdbc.Driver
-      spring.datasource.url=jdbc:mysql://localhost:3306/system_security
-      spring.datasource.username=root
-      spring.datasource.password=root
-      ```
-  - Run from the command prompt: 
-    - ```
-      cd users-administration
-      mvn clean package
-      java -jar target\users-administration-1.0.jar
-      ```
+* DB connection configuration for all components:
+  - ```
+    spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+    spring.datasource.driverClassName=com.mysql.jdbc.Driver
+    spring.datasource.url=jdbc:mysql://localhost:3306/system_security
+    spring.datasource.username=root
+    spring.datasource.password=root
+    ```
 
-* `Authentication` service for login purposes.
+* `System security` service:
+  - Used for:
+    - registering citizens over a country.
+    - login purposes.
   - Run from the command prompt:
     - ```
-      cd authentication
+      cd system-security
       mvn clean package
-      java -jar target\authentication-1.0.jar
+      java -jar target\system-security-1.0.jar
       ```
 
 * Business services represent business activities upon applying automation from a manual-system which interact with the frontend channels that have the below common configuration:
-  - DB connection configuration:
-    - ```
-      spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
-      spring.datasource.driverClassName=com.mysql.jdbc.Driver
-      spring.datasource.url=jdbc:mysql://localhost:3306/system_security
-      spring.datasource.username=root
-      spring.datasource.password=root
-      ```
   - `business-service-1`
   - `business-service-2`
   - Run from the command prompt:
@@ -50,10 +38,9 @@
 
 # Those components shall be live on those ports on the same machine to avoid port conflict:
 
-* Users administration service [8080]
-* Authentication service [8081]
-* Business service 1 [8082]
-* Business service 2 [8083]
+  * System security service [8080]
+  * Business service 1 [8082]
+  * Business service 2 [8083]
 
 ***
 
