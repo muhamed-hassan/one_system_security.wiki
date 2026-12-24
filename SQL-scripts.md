@@ -19,6 +19,7 @@ CREATE TABLE `system_security_configuration` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `jwt_secret` VARCHAR(250) NOT NULL,
   `jwt_expiration` INT UNSIGNED NOT NULL,
+  `authentication_path` VARCHAR(100) NOT NULL,
   `automated_system_name` VARCHAR(100) NOT NULL,
   PRIMARY KEY (`id`)
 );
@@ -120,11 +121,9 @@ CREATE TABLE `numeric_validation_rule` (
 # initialize_system_settings.sql:
 
 ```
-INSERT INTO `system_security_configuration` (`jwt_secret`, `jwt_expiration`, `automated_system_name`) 
-    VALUES ('QiiKLh_g0-CmQlx-foyJ0HA_Qnqk5hB5deXTiFCnLzs3NLSwjGzazVOiWEZvB3sCxyQiR2IQJcl5PAqfxzzF-69E18tozdtDXVKChEqT4gTIv66WGKGrfR_anOayiKoZ139CZ_RL0mv9bYYE18J0EdttknsNTR9s7ONc4DNs8Nc', 86400000, 'dummy_name_of_automated_system');
+INSERT INTO `system_security_configuration` (`jwt_secret`, `jwt_expiration`, `authentication_path`, `automated_system_name`) 
+    VALUES ('QiiKLh_g0-CmQlx-foyJ0HA_Qnqk5hB5deXTiFCnLzs3NLSwjGzazVOiWEZvB3sCxyQiR2IQJcl5PAqfxzzF-69E18tozdtDXVKChEqT4gTIv66WGKGrfR_anOayiKoZ139CZ_RL0mv9bYYE18J0EdttknsNTR9s7ONc4DNs8Nc', 86400000, '/authenticate', 'dummy_name_of_automated_system');
 
-INSERT INTO `unsecured_path` (`path`, `system_security_configuration_id`)
-    VALUES ('/authenticate', (SELECT `id` FROM `system_security_configuration`));
 INSERT INTO `unsecured_path` (`path`, `system_security_configuration_id`)
     VALUES ('/system-actors', (SELECT `id` FROM `system_security_configuration`));
 INSERT INTO `unsecured_path` (`path`, `system_security_configuration_id`)
