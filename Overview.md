@@ -14,9 +14,9 @@
     - enrolling in certain subjects during a certain semester, 
     - ... etc
 
-* Business activities tables can be added to this script `data_definition.sql` as well.
-
-* Remove the `security-layer` over RESTful-endpoints that are responsible of integration with other systems because they're secured by design. They are known ONLY for those other systems during asynchronous-integration utilizing **scheduled-jobs**.
+* Remove the `security-layer`:
+  - from RESTful-endpoints that are responsible of integration with other backend-systems because they're secured by design. They are known ONLY for those other systems during asynchronous-integration utilizing **scheduled-jobs**.
+  - from components that do not has a web-interface.
 
 ***
 
